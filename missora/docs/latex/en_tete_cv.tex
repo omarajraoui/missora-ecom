@@ -1,0 +1,59 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[default]{lato}
+\usepackage[french]{babel}
+\usepackage[left=1.5cm,right=1.5cm,top=1.2cm,bottom=1.2cm]{geometry}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage{fontawesome5}
+\usepackage{ragged2e}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{tabularx}
+\usepackage{multicol}
+\usepackage[hidelinks]{hyperref}
+\definecolor{accent}{HTML}{1F4E79}
+\definecolor{separator}{gray}{0.6}
+\newcommand{\contactsep}{\hspace{1.5mm}{\color{separator}\textbar}\hspace{1.5mm}}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\tabcolsep}{0pt}
+\urlstyle{same}
+\raggedbottom
+\input{glyphtounicode}
+\pdfgentounicode=1
+\titleformat{\section}{\vspace{-4pt}\large\bfseries\color{accent}}{}{0em}{}[\color{accent}\titlerule\vspace{-5pt}]
+
+\begin{document}
+\noindent
+\begin{minipage}[c]{0.22\textwidth}
+  \centering
+  \begin{tikzpicture}
+    \clip (0,0) circle (1.5cm);
+    \node[inner sep=0pt] at (0,0) {\includegraphics[width=3.6cm,height=3.6cm]{profile_photo.png}};
+  \end{tikzpicture}
+\end{minipage}%
+\begin{minipage}[c]{0.78\textwidth}
+  \raggedright
+  {\Huge\bfseries Omar Ajraoui\par}
+  \vspace{2mm}
+  {\large\color{accent} Ingénieur DevOps | Fullstack \& IA Générative\par}
+  \vspace{2mm}
+  {\small
+    \mbox{\faPhone\enspace +33 7 44 78 37 58}\contactsep
+    \mbox{\faEnvelope\enspace\href{mailto:omarajraoui5@gmail.com}{omarajraoui5@gmail.com}}\contactsep
+    \mbox{\faMapMarker*\enspace Paris, France}\par
+    \vspace{1mm}
+    \mbox{\faLinkedin\enspace\href{https://linkedin.com/in/omarajraoui}{linkedin.com/in/omarajraoui}}\contactsep
+    \mbox{\faGithub\enspace\href{https://github.com/omarajraoui}{github.com/omarajraoui}}\par
+  }
+\end{minipage}
+\par\vspace{3mm}
+{\color{accent}\hrule height 0.8pt}
+\vspace{3mm}
+{\normalsize\justifying\noindent Ingénieur logiciel fullstack ayant travaillé sur des projets à fort enjeu technique, dont les Jeux Olympiques Paris 2024. Développement d'applications critiques, intégration de solutions d'IA générative en production (RAG, LLM) et automatisation des pipelines CI/CD.\par}
+\vspace{3mm}
+
+\end{document}

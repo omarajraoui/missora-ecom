@@ -1,0 +1,14 @@
+[Unit]
+Description=ITKEYS API (Flask, 127.0.0.1:5001)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/ITKEYS
+ExecStart=%h/ITKEYS/.venv/bin/python server.py
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=default.target

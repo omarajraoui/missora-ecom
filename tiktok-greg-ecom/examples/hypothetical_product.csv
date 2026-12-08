@@ -1,0 +1,2 @@
+product_id,product_name,market,currency,net_revenue_per_order,landed_product_cost,variable_fees_per_order,returns_allowance_per_order,desired_contribution_after_ads,sources_and_assumptions
+EXAMPLE-ONLY,Exemple fictif sans produit réel,,EUR,250,130,10,10,40,Tous les montants sont des hypothèses pédagogiques ; aucun prix ou fournisseur réel et aucune règle fiscale supposée.

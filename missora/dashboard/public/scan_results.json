@@ -1,0 +1,1798 @@
+{
+  "scan_date": "2026-10-30T16:33:04.542344",
+  "source_status": {
+    "Remotive": {
+      "status": "ok",
+      "fetched": 12
+    },
+    "Himalayas": {
+      "status": "ok",
+      "fetched": 31
+    },
+    "WTTJ": {
+      "status": "ok",
+      "fetched": 14
+    },
+    "FreelanceRepublik": {
+      "status": "ok",
+      "fetched": 17
+    },
+    "Free-Work": {
+      "status": "ok",
+      "fetched": 128
+    },
+    "France Travail": {
+      "status": "ok",
+      "fetched": 37
+    },
+    "LinkedIn": {
+      "status": "ok",
+      "fetched": 127
+    }
+  },
+  "total": 43,
+  "offers": [
+    {
+      "remote": "partial",
+      "title": "Développeur Java / GraphQL",
+      "description": "A propos de la société L’organisation évolue dans le secteur des marchés de l’énergie et s’appuie sur des solutions numériques pour soutenir ses activités d’échange. Elle construit actuellement une nouvelle plateforme backend conçue selon les principes d’une architecture propre et modulaire. Cet environnement associe expertise métier et développement logiciel, avec une attention particulière portée à la qualité du code, aux revues techniques et à la fiabilité des évolutions livrées. La vision, la mission formalisée et les valeurs de l’entreprise ne sont pas précisées dans les informations disponibles [N/A]. Les pratiques décrites pour l’équipe mettent toutefois l’accent sur la rigueur architecturale, l’amélioration continue et l’usage réfléchi de nouveaux outils de développement, notamment l’intelligence artificielle. Ce que le poste implique En tant que développeur ou développeuse Java / GraphQL, vous contribuerez à la construction d’une nouvelle plateforme backend reposant sur une architecture propre et hexagonale. Vous développerez des fonctionnalités en Java et avec l’écosystème Spring, en veillant à respecter la séparation entre les domaines métier, applicatif et infrastructure. Vous écrirez systématiquement des tests unitaires pour le code produit et évaluerez avec discernement la pertinence des tests ou du code générés par l’intelligence artificielle. Vous participerez activement aux revues de code, proposerez des améliorations et identifierez les écarts d’architecture afin de préserver la qualité de la plateforme. La pile technique comprend Java, Spring Boot, GraphQL et PostgreSQL. Une connaissance préalable de GraphQL est appréciée, mais un accompagnement est possible. Le poste est basé à Paris, avec une présence sur site prévue un à deux jours par semaine. La mission est de longue durée, au moins jusqu’à fin 2027. Compétences clés / Ce que nous recherchons Maîtrise de Java moderne (17 ou 21 au minimum) et bonne connaissance de Spring. Expérience concrète de la Clean Architecture ou de l’architecture hexagonale, avec une claire compréhension des couches métier, applicative et infrastructure. Pratique régulière des tests unitaires et capacité à évaluer ceux générés par l’IA. GraphQL apprécié ; curiosité critique envers l’IA, autonomie et esprit d’équipe. Un intérêt pour les marchés financiers ou de l’énergie est un plus.",
+      "company": "Freelance Republik",
+      "source": "freelancerepublik",
+      "source_url": "https://www.freelancerepublik.com/missions/developpeur-java-graphql-7f0eb2a1",
+      "url": "https://www.freelancerepublik.com/missions/developpeur-java-graphql-7f0eb2a1",
+      "contract": "Freelance",
+      "language": "fr",
+      "location": "Paris, Paris, France",
+      "published_at": "2026-10-27",
+      "valid_through": null,
+      "fetched_at": "2026-10-30T15:28:58.771771+00:00",
+      "availability_status": "unverified",
+      "experience_min": null,
+      "days_ago": 3,
+      "opportunity_priority": 76,
+      "opportunity_reasons": [
+        "Freelance",
+        "Hebergement possible : Paris / Lyon / Lille"
+      ],
+      "location_tier": "T1",
+      "score": 100,
+      "matched_skills": [
+        "Java",
+        "Spring Boot",
+        "GraphQL",
+        "PostgreSQL"
+      ],
+      "fit_status": "review",
+      "fit_reasons": [
+        "Lieu accessible depuis Paris, Lyon ou Lille",
+        "Compétences attestées : Java, Spring Boot, GraphQL, PostgreSQL"
+      ],
+      "fit_gaps": [
+        "Expérience minimale non précisée"
+      ],
+      "id": 86,
+      "first_seen_at": "2026-10-30T16:33:04.542344",
+      "last_seen_at": "2026-10-30T16:33:04.542344",
+      "source_links": [
+        {
+          "source": "freework",
+          "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-java-kotlin-groovy-scala/developpeur-java-graphql"
+        }
+      ]
+    },
+    {
+      "source": "linkedin",
+      "title": "Développeur Fullstack Python / React – IA, LLM &amp; CAO (Freelance)",
+      "company": "Synertup",
+      "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-fullstack-python-react-%E2%80%93-ia-llm-cao-freelance-at-synertup-4484474669",
+      "location": "Paris et périphérie",
+      "contract": "Freelance",
+      "days_ago": 1,
+      "salary": "",
+      "description": "<p><strong>Entreprise :</strong> Synertup</p><p><strong>Type de contrat :</strong> Freelance / Indépendant</p><p><strong>Localisation :</strong> 100 % télétravail</p><p><strong>Démarrage :</strong> Dès que possible</p><p><strong>Collaboration :</strong> Première mission ponctuelle, avec perspective de collaboration à long terme</p><p><br></p><p><strong>A PROPOS</strong></p><p>Synertup est une société d'ingénierie sécialisée dans le domaine de la manutention lourde, qui développe une plateforme SaaS innovante destinée à automatiser la création de plans techniques pour les opérations de levage industriel.</p><p>Notre ambition est de simplifier et d'accélérer la production de plans de levage grâce à une combinaison d'automatisation CAO, d'algorithmes géométriques et d'intelligence artificielle.</p><p>Nous recherchons un développeur Fullstack expérimenté, maîtrisant Python, React/TypeScript et l'intégration de solutions d'intelligence artificielle, avec une expérience en programmation CAO ",
+      "remote": "full",
+      "experience_min": 0,
+      "opportunity_priority": 72,
+      "opportunity_reasons": [
+        "Freelance",
+        "Full remote",
+        "Hebergement possible : Paris / Lyon / Lille"
+      ],
+      "score": 0,
+      "matched_skills": [
+        "Python",
+        "React",
+        "TypeScript",
+        "LLM"
+      ],
+      "fit_status": "review",
+      "fit_reasons": [
+        "Télétravail complet annoncé",
+        "Compétences attestées : Python, React, TypeScript, LLM"
+      ],
+      "fit_gaps": [
+        "Expérience minimale non précisée",
+        "Ouverture et conditions à confirmer sur la fiche source"
+      ],
+      "id": 46,
+      "published_at": "2026-10-29",
+      "first_seen_at": "2026-10-30T16:33:04.542344",
+      "last_seen_at": "2026-10-30T16:33:04.542344"
+    },
+    {
+      "title": "un(e) Platform Engineer (DevOps / Cloud Engineer)",
+      "company": "TEOLIA CONSULTING",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/ingenieur-devops-cloud/un-e-platform-engineer-devops-cloud-engineer",
+      "source_url": "https://www.free-work.com/fr/tech-it/job-mission/ingenieur-devops-cloud/un-e-platform-engineer-devops-cloud-engineer",
+      "source": "freework",
+      "contract": "Freelance",
+      "description": "Nous recherche un(e) Platform Engineer (DevOps / Cloud Engineer) expérimenté(e) pour construire, exploiter et faire évoluer l’infrastructure cloud qui héberge les applications de notre client. Vous êtes responsable de la couche plateforme (ressources cloud, Kubernetes, automatisation de l’infrastructure, observabilité et gouvernance des coûts) et travaille en étroite collaboration avec l’hébergeur et avec les équipes de développement qui déploient sur cette plateforme. Au-delà de l’exploitation de la plateforme, le rôle comporte une forte dimension Developer eXperience : les pipelines, l’outillage de packaging et l’observabilité qu’il fournit doivent permettre à chaque équipe de développement de construire, déployer et exploiter ses propres applications de manière simple, rapide, sûre et autonome. Missions : Concevoir, optimiser et maintenir les pipelines CI/CD sous GitHub Actions : workflows réutilisables, runners, cache, gestion des secrets, release/rollback, quality gates. Faire évoluer l'outillage de packaging : images Docker (multi-stage, durcissement, taille) et chart Helm commun à plusieurs applications, versionné et documenté. Déployer et dépanner les workloads Kubernetes, et conseiller les équipes de dev sur leurs ressources : requests/limits, probes, rolling updates. Administrer les clusters en production : node pools et montées de version, ingress et TLS, durcissement, RBAC/OIDC, quotas et PDB, CoreDNS, egress/NAT et plan d'adressage. Provisionner l'infrastructure avec Terraform : modules, state, séparation des environnements, intégration aux revues de code. Mettre en place l'observabilité avec OpenTelemetry et l'écosystème VictoriaMetrics / VictoriaLogs / VictoriaTraces, construire les dashboards Grafana et l'alerting (PromQL/MetricsQL, vmalert). Piloter le dimensionnement et l'autoscaling : HPA/VPA, prescaling avant les grands événements éditoriaux, tests de charge, KEDA et Descheduler. Porter la démarche FinOps : tagging, showback/chargeback, dashboards de coûts, alertes budgétaires, leviers d'économie. Accompagner les équipes de dev : documentation en anglais sur Confluence, points de suivi réguliers, transfert de compétences.",
+      "location": "France",
+      "remote": "full",
+      "salary": "",
+      "experience_min": null,
+      "published_at": "2026-10-13",
+      "fetched_at": "2026-10-30T15:29:08.682103+00:00",
+      "availability_status": "unverified",
+      "language": "fr",
+      "days_ago": 17,
+      "opportunity_priority": 72,
+      "opportunity_reasons": [
+        "Freelance",
+        "Full remote"
+      ],
+      "score": 0,
+      "matched_skills": [
+        "Docker",
+        "Kubernetes",
+        "Terraform",
+        "Grafana"
+      ],
+      "fit_status": "review",
+      "fit_reasons": [
+        "Télétravail complet annoncé",
+        "Compétences attestées : Docker, Kubernetes, Terraform, Grafana"
+      ],
+      "fit_gaps": [
+        "Expérience minimale non précisée",
+        "Ouverture et conditions à confirmer sur la fiche source"
+      ],
+      "id": 87,
+      "first_seen_at": "2026-10-30T16:33:04.542344",
+      "last_seen_at": "2026-10-30T16:33:04.542344"
+    },
+    {
+      "title": "Ingénieur DevOps Cloud / Kubernetes – Python, Terraform, ArgoCD (H/F)",
+      "company": "BEEZEN",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/ingenieur-devops-cloud/ingenieur-devops-cloud-kubernetes-python-terraform-argocd-h-f",
+      "source_url": "https://www.free-work.com/fr/tech-it/job-mission/ingenieur-devops-cloud/ingenieur-devops-cloud-kubernetes-python-terraform-argocd-h-f",
+      "source": "freework",
+      "contract": "Freelance",
+      "description": "Pour un grand groupe bancaire, nous recherchons un Ingénieur DevOps confirmé pour rejoindre l'équipe en charge de l'orchestration de conteneurs. L'équipe intègre les offres cloud de conteneurisation (Kubernetes, OpenShift) dans le SI du groupe et les met à disposition des équipes de développement, prêtes à l'emploi et sécurisées, dans un environnement bancaire régulé. Vos missions : Développer des microservices Java Spring Boot et l'infrastructure associée en Terraform, dans un contexte PaaS Déployer les microservices via les chaînes CI/CD sur Docker / Kubernetes (ArgoCD) Automatiser la configuration et les déploiements (Ansible, Python) Participer à la sécurisation et à l'intégration des offres cloud dans le SI, en respectant les standards du groupe Travailler en mode Agile, suivi des tâches sous JIRA",
+      "location": "Montreuil, Île-de-France",
+      "remote": "partial",
+      "salary": "450 €",
+      "experience_min": null,
+      "published_at": "2026-10-30",
+      "fetched_at": "2026-10-30T15:29:03.028049+00:00",
+      "availability_status": "unverified",
+      "language": "fr",
+      "days_ago": 0,
+      "opportunity_priority": 67,
+      "opportunity_reasons": [
+        "Freelance",
+        "Hebergement possible : Paris / Lyon / Lille"
+      ],
+      "location_tier": "T1",
+      "score": 100,
+      "matched_skills": [
+        "Java",
+        "Spring Boot",
+        "Python",
+        "Docker",
+        "Kubernetes",
+        "OpenShift",
+        "Terraform",
+        "Ansible"
+      ],
+      "fit_status": "review",
+      "fit_reasons": [
+        "Lieu accessible depuis Paris, Lyon ou Lille",
+        "Compétences attestées : Java, Spring Boot, Python, Docker, Kubernetes"
+      ],
+      "fit_gaps": [
+        "Expérience minimale non précisée",
+        "Ouverture et conditions à confirmer sur la fiche source"
+      ],
+      "id": 88,
+      "first_seen_at": "2026-10-30T16:33:04.542344",
+      "last_seen_at": "2026-10-30T16:33:04.542344"
+    },
+    {
+      "remote": "partial",
+      "title": "Développeur fullstack Python React GCP - Junior (H/F)",
+      "description": "Contexte Pour le compte de notre client, nous recherchons un(e) Développeur(se) Fullstack junior pour intervenir sur le développement et la mise en production de solutions digitales intégrant notamment des cas d’usage autour de l’ intelligence artificielle . La mission s’inscrit dans un environnement 100 % Google Cloud Platform . Vos missions Vous interviendrez notamment sur : Le développement backend en Python ; Le développement d’interfaces web en React ; Le déploiement et la mise en production d’applications sur GCP ; L’utilisation de services serverless tels que Cloud Run et Cloud Functions ; La manipulation et l’exploitation de données via BigQuery et/ou PostgreSQL ; L’intégration de fonctionnalités et services liés à des cas d’usage IA. Environnement technique Python React Google Cloud Platform – GCP Cloud Run / Cloud Functions BigQuery PostgreSQL Profil recherché Vous disposez de 1 à 4 ans d’expérience en développement logiciel et avez déjà travaillé sur des projets associant idéalement Python et React . Une première expérience concrète sur GCP , notamment sur le déploiement d’applications ou d’API via Cloud Run ou Cloud Functions , sera particulièrement appréciée. Une expérience ou un intérêt pour les sujets IA/IA générative est un vrai plus. Vos 3 compétences clés Python React Environnement GCP / Cloud Run / Cloud Functions Informations complémentaires : Mission Freelance longue durée : 36 mois Localisation : Saint-Ouen, ligne 14 Démarrage Octobre 2 à 3 jours de télétravail par semaine",
+      "company": "Freelance Republik",
+      "source": "freelancerepublik",
+      "source_url": "https://www.freelancerepublik.com/missions/developpeur-fullstack-python-react-gcp-junior-h-f-8fd81263",
+      "url": "https://www.freelancerepublik.com/missions/developpeur-fullstack-python-react-gcp-junior-h-f-8fd81263",
+      "contract": "Freelance",
+      "language": "fr",
+      "location": "Saint-Ouen-sur-Seine, Seine-Saint-Denis, France",
+      "published_at": "2026-10-06",
+      "valid_through": null,
+      "fetched_at": "2026-10-30T15:28:59.915533+00:00",
+      "availability_status": "unverified",
+      "experience_min": 1,
+      "days_ago": 24,
+      "opportunity_priority": 64,
+      "opportunity_reasons": [
+        "Freelance"
+      ],
+      "score": 0,
+      "matched_skills": [
+        "Python",
+        "React",
+        "PostgreSQL"
+      ],
+      "fit_status": "review",
+      "fit_reasons": [
+        "Lieu accessible depuis Paris, Lyon ou Lille",
+        "Compétences attestées : Python, React, PostgreSQL"
+      ],
+      "fit_gaps": [
+        "Compétences du titre non attestées : GCP",
+        "Technologies demandées non attestées : gcp"
+      ],
+      "id": 83,
+      "first_seen_at": "2026-10-30T16:33:04.542344",
+      "last_seen_at": "2026-10-30T16:33:04.542344"
+    },
+    {
+      "title": "Ops / DevOps",
+      "company": "OCTOGONE",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/ingenieur-devops-cloud/ops-devops-9",
+      "source_url": "https://www.free-work.com/fr/tech-it/job-mission/ingenieur-devops-cloud/ops-devops-9",
+      "source": "freework",
+      "contract": "Freelance",
+      "description": "Nous recherchons un profil Ops / DevOps expérimenté afin d’accompagner l’exploitation, l’industrialisation et la sécurisation des plateformes applicatives reposant sur des infrastructures OpenStack et OpenShift/Kubernetes. La mission s’inscrit dans un environnement à fortes contraintes de disponibilité, de sécurité et d’industrialisation, avec des interactions régulières avec les équipes produit, DevOps, architecture, sécurité et exploitation du ministère. Le consultant intervient notamment sur la mise à disposition et le maintien des environnements, l’intégration et le déploiement des applications, l’automatisation des opérations et le traitement des problématiques d’exploitation. Description Le consultant intervient en expertise sur les plateformes OpenStack, OpenShift et Kubernetes et contribue notamment aux activités suivantes : administration et exploitation de clusters Kubernetes / OpenShift ; administration et utilisation d’infrastructures OpenStack ; mise à disposition et configuration d’environnements applicatifs ; déploiement et exploitation d’applications conteneurisées ; analyse et résolution d’incidents complexes sur les plateformes ; troubleshooting Kubernetes : pods, nodes, ingress, réseau, stockage, ressources et scheduling ; mise en œuvre et amélioration des chaînes de déploiement CI/CD ; automatisation des opérations via Infrastructure as Code et configuration as code ; contribution aux scripts et outils d’exploitation ; gestion des configurations, secrets et paramètres d’environnement ; supervision, monitoring, logs et observabilité des plateformes ; analyse des performances et optimisation des ressources ; maintien en condition opérationnelle et de sécurité ; accompagnement des équipes produit et DevOps ; participation aux choix techniques et aux travaux d’architecture ; documentation des procédures d’installation, d’exploitation et de diagnostic ; transfert de compétences et accompagnement des profils moins expérimentés. Le consultant doit être capable d’intervenir de manière autonome sur des incidents ou problématiques complexes, de proposer des solutions pérennes et de contribuer à l’industrialisation des pratiques Ops. Livrables environnements OpenStack / OpenShift / Kubernetes configurés et opérationnels ; manifests, Helm Charts et configurations Kubernetes/OpenShift ; scripts et automatisations d’exploitation ; playbooks Ansible / code Terraform lorsque pertinent ; pipelines CI/CD et procédures de déploiement ; configurations de supervision et d’observabilité ; procédures d’installation, d’exploitation, de sauvegarde et de reprise ; dossiers et documentation technique à jour ; diagnostics et comptes rendus d’incidents ; recommandations techniques et plans d’action ; documentation des standards et bonnes pratiques ; Compétences Expertise confirmée sur les environnements cloud et conteneurisés, notamment : Kubernetes : architecture, administration, troubleshooting et exploitation ; OpenShift : administration, déploiement et exploitation de workloads ; OpenStack : compute, réseau, stockage et gestion des ressources ; Docker / conteneurisation ; Linux ; Git / GitLab et pipelines CI/CD ; Helm ; Infrastructure as Code : Terraform ; automatisation / configuration : Ansible ; scripting Bash et/ou Python ; réseau : DNS, TCP/IP, routage, load balancing, ingress ; stockage Kubernetes : PV, PVC, StorageClass ; gestion des secrets et configurations ; monitoring et observabilité : Prometheus, Grafana et outils de logs ; analyse d’incidents et troubleshooting ; pratiques DevSecOps et sécurité des plateformes. Compétences clés Obligatoire Docker / Kubernetes OPENSHIFT Openstack LINUX",
+      "location": "Paris, Île-de-France",
+      "remote": "none",
+      "salary": "",
+      "experience_min": null,
+      "published_at": "2026-10-28",
+      "fetched_at": "2026-10-30T15:29:07.243676+00:00",
+      "availability_status": "unverified",
+      "language": "fr",
+      "days_ago": 2,
+      "opportunity_priority": 63,
+      "opportunity_reasons": [
+        "Freelance",
+        "Hebergement possible : Paris / Lyon / Lille"
+      ],
+      "score": 0,
+      "matched_skills": [
+        "Python",
+        "Docker",
+        "Kubernetes",
+        "OpenShift",
+        "GitLab",
+        "Terraform",
+        "Ansible",
+        "Prometheus",
+        "Grafana"
+      ],
+      "fit_status": "review",
+      "fit_reasons": [
+        "Lieu accessible depuis Paris, Lyon ou Lille",
+        "Compétences attestées : Python, Docker, Kubernetes, OpenShift, GitLab"
+      ],
+      "fit_gaps": [
+        "Rythme de présence à confirmer",
+        "Expérience minimale non précisée",
+        "Ouverture et conditions à confirmer sur la fiche source"
+      ],
+      "id": 91,
+      "first_seen_at": "2026-10-30T16:33:04.542344",
+      "last_seen_at": "2026-10-30T16:33:04.542344"
+    },
+    {
+      "title": "Développeur Java React – H/F",
+      "company": "STORM GROUP",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-java-kotlin-groovy-scala/developpeur-java-react-h-f-199",
+      "source_url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-java-kotlin-groovy-scala/developpeur-java-react-h-f-199",
+      "source": "freework",
+      "contract": "Freelance",
+      "description": "#StormYourCareer ✨ Rejoins STORM GROUP et construis ta carrière avec nous ! Aligne les enjeux métiers et les solutions SI Nous recherchons un(e) Développeur(se) Java React pour renforcer nos équipes et accompagner la transformation numérique des applications de nos clients. Au cœur du delivery applicatif, ton rôle consistera à concevoir des fonctionnalités fullstack robustes, à automatiser les déploiements sur des architectures Cloud modernes et à assurer le suivi opérationnel de la production. Ton futur environnement Tu évolueras au sein d’un écosystème technologique exigeant, combinant des architectures microservices complexes et des environnements Cloud managés. En interface directe avec les utilisateurs et les équipes de production, tu seras le garant de la qualité logicielle, de la performance des API et de l’observabilité des plateformes. C’est le cadre idéal pour exprimer ton expertise Java et React, industrialiser des pipelines CI/CD de pointe et piloter la résolution d’incidents critiques en production. Tes missions clés Développement Logiciel Fullstack & Qualité : Concevoir, développer et optimiser les codes sources des applications sur l’ensemble de la stack technique (Back-end et Front-end). Mettre en œuvre une stratégie de validation rigoureuse à travers l’écriture de tests unitaires et de tests d’intégration automatisés. Réaliser des campagnes de validation avancées et rédiger les procès-verbaux (PV) de recette technique pour sécuriser le delivery. Industrialisation, DevOps & Cloud : Assurer la mise en place, la configuration, le déploiement et le monitoring applicatif des différents environnements de travail. Prendre en charge les packages de livraison et assurer le suivi rigoureux de la mise en production selon les standards définis. Garantir la pérennité des développements via la rédaction et la mise à jour de documentations techniques détaillées. Maintien en Conditions Opérationnelles : Assurer le support technique et fonctionnel de niveau supérieur auprès des bénéficiaires et des équipes métiers. Analyser les tableaux de bord d’observabilité pour anticiper les dysfonctionnements et apporter un support de production réactif et efficace. Ton profil Formation : Diplôme d’Ingénieur ou Bac+5 spécialisé en informatique, génie logiciel ou ingénierie des systèmes d’information. Expérience : Tu justifies d’une expérience réussie et significative sur un poste similaire de développeur fullstack, démontrant une autonomie sur les architectures distribuées. Expertise Back-end : Parfaite maîtrise de Java 11 , de l’écosystème Spring & Spring Boot , de l’outil de build Maven , ainsi que des frameworks de test JUnit et Mockito . Expertise Front-end : Maîtrise confirmée de la bibliothèque React pour la conception d’interfaces dynamiques et modulaires. Expertise Cloud & DevOps : Pratique opérationnelle de l’écosystème AWS (ECS, Step Functions, S3, Lambda) , des outils d’observabilité ( Grafana, ELK ) et des technologies de conteneurisation ( Docker, Kubernetes ). CI/CD & Industrialisation : Maîtrise des pipelines et outils d’industrialisation : Git, GitHub, Jenkins, SonarQube, Ansible . Outils d’automatisation des tests & Data : Connaissance de l’outil de test collaboratif FitNesse et solide maîtrise du langage SQL . Langues : Anglais professionnel courant indispensable (contexte international). Tes atouts Culture de la Qualité Logicielle : Attachement profond aux bonnes pratiques de codage, de testabilité (automatisation FitNesse/JUnit) et de documentation. Réactivité et Sens du Service : Esprit analytique affiché et forte capacité d’écoute pour assurer un support de production efficace et proche des utilisateurs. Curiosité et Esprit d’Équipe : Aptitude à collaborer de manière transverse avec les ingénieurs DevOps et système pour optimiser le cycle de vie du produit. Nos avantages Remboursement des titres de transport à hauteur de 75% . Tickets restaurant pris en charge par STORM GROUP à hauteur de 50% ( 10,5€ / jour ). Accès Gymlib / Wellpass (sport et bien-être). Contrat Santé / Prévoyance mis en place auprès de la compagnie Alan. Formation continue : Accès à Udemy Business . Prime de cooptation, prime d’intéressement et de participation. Deux à trois jours de télétravail par semaine. 5 raisons de nous rejoindre Parcours sur mesure : Co-construis une trajectoire professionnelle unique, adaptée à tes ambitions. Missions Stratégiques : Interviens sur des projets d’envergure, en parfaite cohérence avec ton expertise. Suivi Dédié : Bénéficie d’un pilotage annuel structuré pour garantir ta progression continue. Excellence Continue : Développe tes compétences au quotidien au sein d’un écosystème exigeant. Performance Durable : Évolue dans un cadre où l’exigence métier respecte ton équilibre de vie. Notre processus de sélection Échange introductif avec un chargé de recrutement. Entretien métier avec évaluation technique approfondie. Rencontre finale pour validation du fit et projection sur la mission. Storm Group encourage une culture inclusive et multiculturelle où la diversité des profils nourrit notre intelligence collective. En rejoignant la Storm Team, tu intègres un écosystème engagé qui place le développement de tes talents au cœur de sa stratégie, tout en agissant concrètement pour la solidarité et la réduction de l'empreinte environnementale, aussi bien au sein de nos bureaux que dans les projets d'envergure que nous menons chez nos clients.",
+      "location": "75002, Paris, Île-de-France",
+      "remote": "partial",
+      "salary": "500-550 €",
+      "experience_min": null,
+      "published_at": "2026-10-30",
+      "fetched_at": "2026-10-30T15:29:04.454921+00:00",
+      "availability_status": "unverified",
+      "language": "fr",
+      "days_ago": 0,
+      "opportunity_priority": 55,
+      "opportunity_reasons": [
+        "Freelance",
+        "Hebergement possible : Paris / Lyon / Lille"
+      ],
+      "location_tier": "T1",
+      "score": 100,
+      "matched_skills": [
+        "Java",
+        "Spring Boot",
+        "React",
+        "Docker",
+        "Kubernetes",
+        "Ansible",
+        "Grafana"
+      ],
+      "fit_status": "review",
+      "fit_reasons": [
+        "Lieu accessible depuis Paris, Lyon ou Lille",
+        "Compétences attestées : Java, Spring Boot, React, Docker, Kubernetes"
+      ],
+      "fit_gaps": [
+        "Technologies demandées non attestées : aws",
+        "Expérience minimale non précisée",
+        "Ouverture et conditions à confirmer sur la fiche source"
+      ],
+      "id": 93,
+      "first_seen_at": "2026-10-30T16:33:04.542344",
+      "last_seen_at": "2026-10-30T16:33:04.542344"
+    },
+    {
+      "source": "linkedin",
+      "title": "Développeur Fullstack Java Angular - Mission de 1,5/2 mois (IT) / Freelance",
+      "company": "Free-Work",
+      "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-fullstack-java-angular-mission-de-1-5-2-mois-it-freelance-at-free-work-4483069125",
+      "location": "Paris",
+      "contract": "Freelance",
+      "days_ago": 0,
+      "salary": "",
+      "description": "Notre client, un grand groupe bancaire français, recherche un consultant développeur Full Stack pour intervenir sur des projets au sein de son département Sécurité, pour une durée d’un mois et demi.<br><br>Vos missions :<br><br><ul><li>Développer de nouvelles fonctionnalités back-end (Java, Spring) et front-end (Angular)</li><li>Concevoir et exposer des API REST</li><li>Assurer la maintenance évolutive et corrective des applications</li><li>Rédiger les tests unitaires et garantir la qualité du code</li><li>Participer à la mise en place et au suivi d’indicateurs (KPI)<br><br><br></li></ul>Profil candidat:<br><br><strong>Compétences attendues<br><br></strong><ul><li>Java, Spring Boot : maîtrise confirmée</li><li>Angular, TypeScript, HTML/CSS</li><li>API REST, SQL</li><li>Tests automatisés (JUnit, Mockito)</li><li>Git, Maven, intégration continue</li><li>Appréciées : Docker, Kubernetes, sensibilité cybersécurité<br><br><br></li></ul><strong>Profil recherché<br><br></strong><ul><li>Bac+5 o",
+      "remote": "",
+      "experience_min": 0,
+      "opportunity_priority": 54,
+      "opportunity_reasons": [
+        "Freelance",
+        "Hebergement possible : Paris / Lyon / Lille"
+      ],
+      "location_tier": "T1",
+      "score": 100,
+      "matched_skills": [
+        "Java",
+        "Spring Boot",
+        "TypeScript",
+        "Docker",
+        "Kubernetes"
+      ],
+      "fit_status": "review",
+      "fit_reasons": [
+        "Lieu accessible depuis Paris, Lyon ou Lille",
+        "Compétences attestées : Java, Spring Boot, TypeScript, Docker, Kubernetes"
+      ],
+      "fit_gaps": [
+        "Rythme de présence à confirmer",
+        "Compétences du titre non attestées : Angular",
+        "Expérience minimale non précisée",
+        "Ouverture et conditions à confirmer sur la fiche source"
+      ],
+      "id": 94,
+      "published_at": "2026-10-30",
+      "first_seen_at": "2026-10-30T16:33:04.542344",
+      "last_seen_at": "2026-10-30T16:33:04.542344"
+    },
+    {
+      "title": "n8n AI Automation Specialist - Paid QA & Stress Testing",
+      "company": "Client non identifié",
+      "recruiter": "Auteur n8n : cobasuyi",
+      "source": "n8n_community",
+      "source_url": "https://community.n8n.io/t/looking-for-n8n-ai-automation-specialist-paid-qa-stress-testing/319256",
+      "url": "https://community.n8n.io/t/looking-for-n8n-ai-automation-specialist-paid-qa-stress-testing/319256",
+      "contract": "Freelance",
+      "remote": "",
+      "location": "Localisation à vérifier",
+      "experience_min": null,
+      "description": "Projet payé de revue et de tests d'agents IA n8n existants avant démonstration client. Vérifier les workflows, les intégrations API/webhooks, les cas limites et les erreurs. Un premier agent sert d'essai payé ; le lieu, les honoraires et les outils Vapi, Twilio et ElevenLabs sont à clarifier par message direct.",
+      "eligibility_note": "Pilote payé annoncé ; confirmer l'ouverture, le budget et les outils indispensables.",
+      "days_ago": 24,
+      "source_note": "Fiche consultée le 2026-10-28 ; ouverture à revérifier avant candidature.",
+      "id": 84,
+      "published_at": "2026-10-06",
+      "first_seen_at": "2026-10-30T16:33:04.542344",
+      "last_seen_at": "2026-10-30T16:33:04.542344",
+      "matched_skills": [
+        "n8n"
+      ],
+      "fit_status": "review",
+      "fit_reasons": [
+        "Compétences attestées : n8n"
+      ],
+      "fit_gaps": [
+        "Lieu exact ou accès depuis la France à confirmer",
+        "Expérience minimale non précisée",
+        "Identité du client, budget et ouverture à confirmer"
+      ],
+      "opportunity_priority": 53
+    },
+    {
+      "title": "Développeur back (java 21)",
+      "company": "ESENCA",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-java-kotlin-groovy-scala/developpeur-back-java-21-1",
+      "source_url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-java-kotlin-groovy-scala/developpeur-back-java-21-1",
+      "source": "freework",
+      "contract": "Freelance",
+      "description": "Contexte de la mission Dans le cadre de l’évolution d’une application stratégique de facturation B2B et de la préparation aux exigences réglementaires liées à la facturation électronique, nous recherchons un Développeur Back-End Java 21 expérimenté. Vous intégrerez une équipe technique en charge d’un produit en production, avec pour objectifs d’accélérer la livraison de nouvelles fonctionnalités, de renforcer la qualité et la sécurité applicatives, d’intégrer des usages d’intelligence artificielle dans le cycle de développement et d’optimiser les coûts d’exploitation. La mission s’inscrit dans un environnement exigeant, marqué par des délais de livraison contraints, des enjeux de continuité de service et une forte attention portée à la performance et à la conformité. Missions principales 1. Développement Back-End et architecture Concevoir, développer et déployer de nouvelles fonctionnalités en Java 21. Participer au cadrage technique et aux choix d’architecture logicielle. Développer et maintenir des applications et services s’appuyant sur Kafka et MongoDB. Garantir la robustesse, la sécurité, la performance et la maintenabilité du code. Assurer la continuité de service et sécuriser les mises en production. Contribuer à l’amélioration continue de l’architecture existante. 2. Qualité logicielle et industrialisation Concevoir et maintenir des tests automatisés. Identifier et réduire la dette technique. Participer aux revues de code et diffuser les bonnes pratiques de développement. Améliorer les processus d’intégration et de déploiement continus. Documenter les solutions techniques et contribuer à la montée en compétences de l’équipe. 3. Intégration de l’intelligence artificielle Identifier les cas d’usage pertinents de l’IA dans le cycle de développement. Concevoir et intégrer des agents et des compétences IA ( agents/skills ) dans les pratiques d’ingénierie. Industrialiser les usages de l’IA pour améliorer la productivité et fiabiliser les développements. Contribuer à la réduction du time-to-market et à l’amélioration de la qualité des livrables. 4. Optimisation FinOps Analyser les coûts d’exploitation de la solution existante. Identifier et prioriser les leviers d’optimisation des ressources et de l’architecture. Proposer des évolutions techniques permettant d’améliorer le rapport coût/performance. Mettre en œuvre des actions d’optimisation sans dégrader la disponibilité, la sécurité ni la qualité de service. Formaliser un plan d’optimisation FinOps assorti de recommandations priorisées. Compétences techniques requises Compétences indispensables Java 21 : expertise confirmée. Apache Kafka : expertise confirmée. Architecture logicielle : niveau confirmé. Développement Back-End et conception de solutions robustes et évolutives. Compétences importantes Tests automatisés et assurance qualité logicielle. Gestion et réduction de la dette technique. Sécurisation des applications et des mises en production. Maîtrise de MongoDB. Compétences appréciées Intégration de l’intelligence artificielle dans le cycle de développement. Mise en œuvre d’agents IA et de skills. Connaissances des pratiques FinOps et de l’optimisation des coûts d’infrastructure. Expérience des environnements de production à fortes exigences de disponibilité et de conformité. Pratique des méthodes d’intégration et de déploiement continus (CI/CD).",
+      "location": "Lille, Hauts-de-France",
+      "remote": "partial",
+      "salary": "400-440 €",
+      "experience_min": null,
+      "published_at": "2026-10-27",
+      "fetched_at": "2026-10-30T15:28:59.462824+00:00",
+      "availability_status": "unverified",
+      "language": "fr",
+      "days_ago": 3,
+      "opportunity_priority": 52,
+      "opportunity_reasons": [
+        "Freelance",
+        "Hebergement possible : Paris / Lyon / Lille"
+      ],
+      "score": 0,
+      "matched_skills": [
+        "Java",
+        "MongoDB"
+      ],
+      "fit_status": "review",
+      "fit_reasons": [
+        "Lieu accessible depuis Paris, Lyon ou Lille",
+        "Compétences attestées : Java, MongoDB"
+      ],
+      "fit_gaps": [
+        "Expérience minimale non précisée",
+        "Ouverture et conditions à confirmer sur la fiche source"
+      ],
+      "id": 97,
+      "first_seen_at": "2026-10-30T16:33:04.542344",
+      "last_seen_at": "2026-10-30T16:33:04.542344"
+    },
+    {
+      "title": "Développeur Python – Orchestrateur de cloud privé",
+      "company": "KEONI CONSULTING",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-python/developpeur-python-orchestrateur-de-cloud-prive",
+      "source_url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-python/developpeur-python-orchestrateur-de-cloud-prive",
+      "source": "freework",
+      "contract": "Freelance",
+      "description": "Contexte et objectif Objectif global : contribuer au développement et à l’amélioration d’un orchestrateur de cloud privé développé en interne en Python, dans le cadre de la refonte du cloud privé du client. Mission et responsabilités Le développeur rejoint l’équipe chargée de faire évoluer l’orchestrateur de cloud privé. Il contribue à la conception et au développement de nouvelles fonctionnalités à partir des besoins et des retours des utilisateurs, ainsi qu’à la correction des anomalies signalées. Il intervient dans le respect des choix d’architecture et des spécifications fonctionnelles et techniques, en veillant à la qualité du code, des tests et de la documentation. Organisation : la mission s’inscrit au sein d’une équipe de 5 personnes assurant le développement et la maintenance de l’orchestrateur. Développement de fonctionnalités : analyser les besoins et les retours utilisateurs, contribuer à la conception technique et développer les évolutions en Python. Implémenter les interfaces et/ou services concernés, ainsi que les accès aux données nécessaires, conformément aux spécifications et aux choix d’architecture. Correction des anomalies et support technique : analyser les problèmes remontés par les utilisateurs, en identifier les causes et mettre en œuvre les correctifs adaptés. Vérifier le bon fonctionnement après correction et contribuer au support technique tout au long de la vie de l’application. Documentation : rédiger et maintenir la documentation technique des fonctionnalités, des services et des corrections réalisées afin de faciliter leur compréhension, leur utilisation et leur maintenance par l’équipe. Tests et qualité : écrire et maintenir les tests associés aux développements, vérifier la conformité aux besoins et contrôler l’absence de régression lors des évolutions et des corrections. Contribuer à l’intégration des développements dans le dispositif d’intégration continue de l’équipe. Compétences requises Python – niveau confirmé – impératif : concevoir, développer et maintenir des fonctionnalités et services ; analyser le code existant, corriger les anomalies et écrire les tests associés. OpenShift – niveau junior – souhaitable : disposer de premières connaissances de la plateforme et comprendre l’environnement dans lequel s’inscrivent les développements de l’orchestrateur. Intégration continue – niveau junior – souhaitable : comprendre les principes d’automatisation des tests et de validation des développements, et pouvoir contribuer au dispositif existant. Compétence linguistique Anglais professionnel – impératif : être en mesure de comprendre et de rédiger de la documentation technique, ainsi que d’échanger dans un contexte professionnel.",
+      "location": "Paris, Île-de-France",
+      "remote": "partial",
+      "salary": "400-480 €",
+      "experience_min": null,
+      "published_at": "2026-10-27",
+      "fetched_at": "2026-10-30T15:29:02.891065+00:00",
+      "availability_status": "unverified",
+      "language": "fr",
+      "days_ago": 3,
+      "opportunity_priority": 52,
+      "opportunity_reasons": [
+        "Freelance",
+        "Hebergement possible : Paris / Lyon / Lille"
+      ],
+      "location_tier": "T1",
+      "score": 110,
+      "matched_skills": [
+        "Python",
+        "OpenShift"
+      ],
+      "fit_status": "review",
+      "fit_reasons": [
+        "Lieu accessible depuis Paris, Lyon ou Lille",
+        "Compétences attestées : Python, OpenShift"
+      ],
+      "fit_gaps": [
+        "Expérience minimale non précisée",
+        "Ouverture et conditions à confirmer sur la fiche source"
+      ],
+      "id": 95,
+      "first_seen_at": "2026-10-30T16:33:04.542344",
+      "last_seen_at": "2026-10-30T16:33:04.542344"
+    },
+    {
+      "title": "Développeur Web React - CRO",
+      "company": "VISIAN",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-front-end-javascript-node-react-angular-vue/developpeur-web-react-cro",
+      "source_url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-front-end-javascript-node-react-angular-vue/developpeur-web-react-cro",
+      "source": "freework",
+      "contract": "Freelance",
+      "description": "Contexte : Nous recherchons un développeur / une développeuse Web spécialisé(e) en React , ayant déjà travaillé sur des sujets de CRO (Conversion Rate Optimization) , pour accompagner l’équipe dans le développement d’expérimentations web, la gestion de sa plateforme d’A/B testing et la mise en place de feature flags. Missions : Concevoir, développer, déployer et maintenir des fonctionnalités front-end destinées à optimiser les parcours utilisateurs et les taux de conversion, au sein d’une équipe agile et dans un environnement d’applications web à fort trafic. Intervenir principalement sur des applications React / TypeScript , en collaboration avec les équipes CRO, produit, UX/UI et techniques. Traduire les hypothèses d’expérimentation en implémentations techniques fiables, performantes et mesurables. Contribuer au développement d’A/B tests client-side, à l’intégration de feature flags et à la qualité des mises en production. Veiller à la fiabilité du tracking et au bon fonctionnement des variantes, tout en limitant leur impact sur les performances et l’expérience utilisateur. Développement et intégration d’A/B tests client-side sur les parcours web. Développement de composants et de fonctionnalités React / TypeScript dans le cadre des expérimentations. Mise en place de feature flags et accompagnement des développeurs dans leur utilisation. Intégration et vérification du tracking nécessaire à la mesure des expérimentations, en lien avec les équipes CRO et analytics. Développement et maintenance des tests unitaires, d’intégration et end-to-end. Réalisation de revues de code et rédaction de documents de conception technique. Analyse et correction des anomalies liées aux expérimentations et aux parcours utilisateurs. Contribution à la validation des critères d’acceptation et à la fiabilité des releases. Participation aux cérémonies agiles : daily meetings, estimation des tâches et rétrospectives. Contribution à la qualité, aux performances, à l’accessibilité et à la sécurité des applications web.",
+      "location": "Paris, Île-de-France",
+      "remote": "partial",
+      "salary": "",
+      "experience_min": null,
+      "published_at": "2026-10-23",
+      "fetched_at": "2026-10-30T15:29:04.397696+00:00",
+      "availability_status": "unverified",
+      "language": "fr",
+      "days_ago": 7,
+      "opportunity_priority": 52,
+      "opportunity_reasons": [
+        "Freelance",
+        "Hebergement possible : Paris / Lyon / Lille"
+      ],
+      "location_tier": "T1",
+      "score": 100,
+      "matched_skills": [
+        "React",
+        "TypeScript"
+      ],
+      "fit_status": "review",
+      "fit_reasons": [
+        "Lieu accessible depuis Paris, Lyon ou Lille",
+        "Compétences attestées : React, TypeScript"
+      ],
+      "fit_gaps": [
+        "Expérience minimale non précisée",
+        "Ouverture et conditions à confirmer sur la fiche source"
+      ],
+      "id": 96,
+      "first_seen_at": "2026-10-30T16:33:04.542344",
+      "last_seen_at": "2026-10-30T16:33:04.542344"
+    },
+    {
+      "title": "Développeur Fullstack Java / React (h/f)",
+      "company": "emagine Consulting SARL",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-java-kotlin-groovy-scala/developpeur-fullstack-java-react-h-f-57",
+      "source_url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-java-kotlin-groovy-scala/developpeur-fullstack-java-react-h-f-57",
+      "source": "freework",
+      "contract": "Freelance",
+      "description": "Localisation: Val de Fontenay ; 1 jour de TT par semaine Durée: 3 ans Résumé Le poste de Développeur Fullstack Java / React a pour principal enjeu la conception et la livraison de solutions IT simples, innovantes, évolutives et sécurisées, en collaboration avec les clients, tout en garantissant la qualité des livrables. Livrables : Analyse technique et conception de solutions logicielles. Développement et maintenance des composants backend (Java, Spring Boot, APIs REST). Développement et maintenance des interfaces utilisateur (React, Redux, TypeScript, Angular). Contribution aux phases de tests (unitaires, intégration, automatisation). Rédaction de documentation technique et fonctionnelle. Veille technologique et proposition d'améliorations continues. Suivi de production. Respect des processus internes de sécurité, conformité et qualité. Compétences : Expérience en Java (Spring Boot). Compétences en développement d'APIs REST. Connaissances en React et Redux. Expérience en tests (unitaires et d'intégration). Maîtrise de Git et des conventions de nommage.",
+      "location": "94120, Fontenay-sous-Bois, Île-de-France",
+      "remote": "partial",
+      "salary": "500-530 €",
+      "experience_min": null,
+      "published_at": "2026-10-26",
+      "fetched_at": "2026-10-30T15:29:06.251266+00:00",
+      "availability_status": "unverified",
+      "language": "fr",
+      "days_ago": 4,
+      "opportunity_priority": 50,
+      "opportunity_reasons": [
+        "Freelance",
+        "Hebergement possible : Paris / Lyon / Lille"
+      ],
+      "location_tier": "T1",
+      "score": 100,
+      "matched_skills": [
+        "Java",
+        "Spring Boot",
+        "React",
+        "TypeScript"
+      ],
+      "fit_status": "review",
+      "fit_reasons": [
+        "Lieu accessible depuis Paris, Lyon ou Lille",
+        "Compétences attestées : Java, Spring Boot, React, TypeScript"
+      ],
+      "fit_gaps": [
+        "Technologies demandées non attestées : angular",
+        "Expérience minimale non précisée",
+        "Ouverture et conditions à confirmer sur la fiche source"
+      ],
+      "id": 98,
+      "first_seen_at": "2026-10-30T16:33:04.542344",
+      "last_seen_at": "2026-10-30T16:33:04.542344"
+    },
+    {
+      "title": "[LFR] Développeur Python Django en Remote  - 2029",
+      "company": "ISUPPLIER",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-python/lfr-developpeur-python-django-en-remote-2029",
+      "source_url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-python/lfr-developpeur-python-django-en-remote-2029",
+      "source": "freework",
+      "contract": "Freelance",
+      "description": "Dans le cadre de l'évolution de son offre de services d'infrastructure, le client prépare pour 2027 un projet d'automatisation de la gestion du cycle de vie des certificats numériques publics (CLM). La mission s'inscrit dans un contexte de renforcement des exigences de sécurité et d'accélération de la fréquence des renouvellements de certificats. Elle vise à développer les services et les mécanismes d'automatisation nécessaires au renouvellement, au déploiement et à la supervision des certificats, en coordination avec les équipes concernées. Missions : - Développer les services web d'infrastructure exposés via des API REST - Développer les Jobs Template Tower et les playbooks Ansible - Automatiser la gestion des certificats numériques, notamment leur renouvellement, leur déploiement et leur supervision - Réaliser des revues de code - Développer et maintenir les pipelines CI/CD avec GitLab CI - Déployer le code sur les différents environnements de staging du produit - Réaliser des prototypes pour valider les solutions techniques envisagées - Valider les merge requests - Analyser, comprendre et résoudre les incidents - Développer et déployer les correctifs nécessaires à la résolution des incidents - Accompagner les recettes métiers - Réaliser des démonstrations des solutions développées Profil attendu : Développeur web confirmé disposant d'au moins sept ans d'expérience dans les langages orientés objet et le développement de services web REST. Une expertise en Python et Django est requise, ainsi que de solides compétences en Angular, CSS, JavaScript, GitLab CI et Linux. Le candidat maîtrise PostgreSQL et Docker, avec une connaissance souhaitée d'Ansible et des environnements OpenShift ou Kubernetes. Une expérience des API, scripts et outils d'intégration dédiés à l'automatisation des certificats, une bonne culture Cloud et DevOps ainsi qu'une forte culture Agile sont attendues. Un diplôme d'ingénieur de Grande École est requis.",
+      "location": "Nantes, Pays de la Loire",
+      "remote": "full",
+      "salary": "200-400 €",
+      "experience_min": null,
+      "published_at": "2026-10-28",
+      "fetched_at": "2026-10-30T15:29:02.902926+00:00",
+      "availability_status": "unverified",
+      "language": "fr",
+      "days_ago": 2,
+      "opportunity_priority": 48,
+      "opportunity_reasons": [
+        "Freelance",
+        "Full remote"
+      ],
+      "location_tier": "T2",
+      "score": 100,
+      "matched_skills": [
+        "Python",
+        "Docker",
+        "Kubernetes",
+        "OpenShift",
+        "GitLab",
+        "Ansible",
+        "PostgreSQL"
+      ],
+      "fit_status": "review",
+      "fit_reasons": [
+        "Télétravail complet annoncé",
+        "Compétences attestées : Python, Docker, Kubernetes, OpenShift, GitLab"
+      ],
+      "fit_gaps": [
+        "Compétences du titre non attestées : Django",
+        "Technologies demandées non attestées : angular, django",
+        "Expérience minimale non précisée",
+        "Ouverture et conditions à confirmer sur la fiche source"
+      ],
+      "id": 99,
+      "first_seen_at": "2026-10-30T16:33:04.542344",
+      "last_seen_at": "2026-10-30T16:33:04.542344"
+    },
+    {
+      "source": "francetravail",
+      "title": "ingénieur informatique Automatisation Ansible / Python  Infrastructure IaaS (IT) / Freelance (H/F)",
+      "company": "",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/8069475",
+      "location": "Île-De-France",
+      "contract": "Freelance",
+      "days_ago": 11,
+      "salary": "",
+      "description": "Vos futures responsabilités sont listées ci-dessous:\n\n(1) Gouvernance & stratégie SSI\n\n * Définir, faire évoluer et déployer la Politique de Sécurité des Systèmes d'Information (PSSI)\n * Piloter le...",
+      "remote": "",
+      "experience_min": 0,
+      "opportunity_priority": 48,
+      "opportunity_reasons": [
+        "Freelance",
+        "Hebergement possible : Paris / Lyon / Lille"
+      ],
+      "location_tier": "T1",
+      "score": 89,
+      "matched_skills": [
+        "Python",
+        "Ansible"
+      ],
+      "fit_status": "review",
+      "fit_reasons": [
+        "Lieu accessible depuis Paris, Lyon ou Lille",
+        "Compétences attestées : Python, Ansible"
+      ],
+      "fit_gaps": [
+        "Rythme de présence à confirmer",
+        "Expérience minimale non précisée",
+        "Ouverture et conditions à confirmer sur la fiche source"
+      ],
+      "id": 39,
+      "published_at": "2026-10-19",
+      "first_seen_at": "2026-10-30T16:33:04.542344",
+      "last_seen_at": "2026-10-30T16:33:04.542344"
+    },
+    {
+      "title": "Développeur Java H/F",
+      "company": "HAYS France ",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-java-kotlin-groovy-scala/developpeur-java-h-f-1347",
+      "source_url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-java-kotlin-groovy-scala/developpeur-java-h-f-1347",
+      "source": "freework",
+      "contract": "Freelance",
+      "description": "Nous recherchons pour le compte de notre client, un(e) Développeur(euse) Java en freelance ou portage salarial. Démarrage : ASAP Localisation : Lille Durée : mission longue Télétravail : 2j/ semaine Missions Principales : Développer, tester, documenter et livrer les fonctionnalités des nouvelles releases. Appliquer les préconisations d'architecture, de sécurité et de performance. Assurer la qualité et la robustesse des développements, en veillant à leur adéquation avec les user stories préparées par le PO. Mettre en place et maintenir des pipelines CI/CD pour garantir un déploiement continu et fiable du produit. Assurer la surveillance proactive des systèmes, l'analyse des journaux et la résolution des problèmes opérationnels. Challenger les coéquipiers sur le contenu des prochaines releases. Évaluer la charge de développement des prochaines releases et les \"reste à faire\" sur les développements en cours.",
+      "location": "Lille, Hauts-de-France",
+      "remote": "partial",
+      "salary": "250-390 €",
+      "experience_min": null,
+      "published_at": "2026-10-27",
+      "fetched_at": "2026-10-30T15:28:59.437786+00:00",
+      "availability_status": "unverified",
+      "language": "fr",
+      "days_ago": 3,
+      "opportunity_priority": 47,
+      "opportunity_reasons": [
+        "Freelance",
+        "Hebergement possible : Paris / Lyon / Lille"
+      ],
+      "score": 0,
+      "matched_skills": [
+        "Java"
+      ],
+      "fit_status": "review",
+      "fit_reasons": [
+        "Lieu accessible depuis Paris, Lyon ou Lille",
+        "Compétences attestées : Java"
+      ],
+      "fit_gaps": [
+        "Expérience minimale non précisée",
+        "Ouverture et conditions à confirmer sur la fiche source"
+      ],
+      "id": 102,
+      "first_seen_at": "2026-10-30T16:33:04.542344",
+      "last_seen_at": "2026-10-30T16:33:04.542344"
+    },
+    {
+      "title": "Software Engineer Python",
+      "company": "W Executive France SAS",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-python/software-engineer-python-3",
+      "source_url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-python/software-engineer-python-3",
+      "source": "freework",
+      "contract": "Freelance",
+      "description": "Le profil doit monter en compétence sur le contexte fonctionnel du projet afin de produire des développements conformes aux exigences indiquées dans les User Stories. Ce profil doit avoir une parfaite connaissance  des bonnes pratiques de développements et les appliquer. Cela passe notamment par : la ouverture de tests unitaires, la bonne factorisation du code, le documentation du code, la vérification de tout code généré par IA etc. Le profil doit pouvoir macro-estimer les développements afin de donner de la visibilité à l’équipe projet L.e profil doit être particulièrement solide sur : Python / FastAPI / Pydantic / Pandas / Plotly avec une excellente maîtrise de la POO, niveau 3 - Excellent . Vue.js / Node.js / SPA , niveau 2 - Confirmé . GitLab, Docker, Kubernetes, SonarQube, Checkmarx et bases de données relationnelles, notamment PostgreSQL , niveau confirmé. Outils IA d'aide au développement et connaissance de leurs limites",
+      "location": "Saint-Denis, Île-de-France",
+      "remote": "partial",
+      "salary": "400-600 €",
+      "experience_min": null,
+      "published_at": "2026-10-26",
+      "fetched_at": "2026-10-30T15:29:01.479085+00:00",
+      "availability_status": "unverified",
+      "language": "fr",
+      "days_ago": 4,
+      "opportunity_priority": 47,
+      "opportunity_reasons": [
+        "Freelance",
+        "Hebergement possible : Paris / Lyon / Lille"
+      ],
+      "location_tier": "T1",
+      "score": 100,
+      "matched_skills": [
+        "Python",
+        "Docker",
+        "Kubernetes",
+        "GitLab",
+        "PostgreSQL"
+      ],
+      "fit_status": "review",
+      "fit_reasons": [
+        "Lieu accessible depuis Paris, Lyon ou Lille",
+        "Compétences attestées : Python, Docker, Kubernetes, GitLab, PostgreSQL"
+      ],
+      "fit_gaps": [
+        "Technologies demandées non attestées : node.js, checkmarx",
+        "Expérience minimale non précisée",
+        "Ouverture et conditions à confirmer sur la fiche source"
+      ],
+      "id": 89,
+      "first_seen_at": "2026-10-30T16:33:04.542344",
+      "last_seen_at": "2026-10-30T16:33:04.542344"
+    },
+    {
+      "title": "Développeur(se) Front-End React / TypeScript",
+      "company": "Syneam",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-front-end-javascript-node-react-angular-vue/developpeur-se-front-end-react-typescript",
+      "source_url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-front-end-javascript-node-react-angular-vue/developpeur-se-front-end-react-typescript",
+      "source": "freework",
+      "contract": "Freelance",
+      "description": "Au sein d'une banque en ligne, vous intégrez l'équipe en charge du site vitrine et de l'acquisition de trafic. L'objectif étant de faire évoluer un site public performant, accessible et optimisé SEO, alimenté par un CMS headless. Descriptif de la mission Développer et maintenir les évolutions du site vitrine en React 19 / TypeScript Concevoir des composants réutilisables et contribuer au design system (Storybook, Figma) Optimiser les performances (Core Web Vitals), l'accessibilité (WCAG 2.1 AA) et le SEO (SSR/SSG, JSON-LD) Travailler avec Contentful (modélisation, APIs, previews) et Gatsby (SSG/SSR, GraphQL) Participer à l'industrialisation : GitHub Actions, tests, qualité de code, déploiement sur AWS (S3/CloudFront) Assurer le suivi en production (Datadog) et être autonome de la conception à la mise en prod Collaborer avec les équipes produit, marketing, design et contenu, et documenter vos choix techniques",
+      "location": "Île-de-France, France",
+      "remote": "partial",
+      "salary": "",
+      "experience_min": null,
+      "published_at": "2026-10-20",
+      "fetched_at": "2026-10-30T15:29:04.510996+00:00",
+      "availability_status": "unverified",
+      "language": "fr",
+      "days_ago": 10,
+      "opportunity_priority": 45,
+      "opportunity_reasons": [
+        "Freelance",
+        "Hebergement possible : Paris / Lyon / Lille"
+      ],
+      "score": 0,
+      "matched_skills": [
+        "React",
+        "TypeScript",
+        "GraphQL"
+      ],
+      "fit_status": "review",
+      "fit_reasons": [
+        "Lieu accessible depuis Paris, Lyon ou Lille",
+        "Compétences attestées : React, TypeScript, GraphQL"
+      ],
+      "fit_gaps": [
+        "Technologies demandées non attestées : aws",
+        "Expérience minimale non précisée",
+        "Ouverture et conditions à confirmer sur la fiche source"
+      ],
+      "id": 103,
+      "first_seen_at": "2026-10-30T16:33:04.542344",
+      "last_seen_at": "2026-10-30T16:33:04.542344"
+    },
+    {
+      "remote": "partial",
+      "title": "Développeur back-end Node.js (F/H)",
+      "description": "A propos de la société Acteur majeur de son secteur en France, l’entreprise propose des contenus qui accompagnent chaque jour un large public. En tant qu’organisation de service public, elle contribue à la vie sociale et culturelle du pays à travers son offre de programmes. Sa mission consiste à concevoir et diffuser des contenus répondant aux attentes de publics variés. Elle s’appuie sur une ambition éditoriale forte et une exigence constante dans la définition de son offre. Dans un environnement médiatique en évolution, elle développe également ses services et ses outils numériques afin de proposer des expériences accessibles et fiables. Les équipes travaillent au croisement des enjeux technologiques, éditoriaux et de service au public. La qualité, la pérennité et la performance des applications sont essentielles, notamment pour répondre aux variations importantes d’audience. Ce que le poste implique Nous recherchons un(e) développeur(se) back-end Node.js senior pour contribuer au développement et à l’évolution d’applications liées aux services en direct. Au sein des équipes produit et technologies, vous participerez à l’analyse des besoins métier, puis concevrez et développerez de nouvelles fonctionnalités. Vous assurerez également la maintenance corrective et évolutive des applications existantes et améliorerez leur qualité, leur lisibilité et leurs performances. L’environnement technique comprend Node.js 24, NestJS et Express, ainsi que la gestion de traitements asynchrones avec RabbitMQ et l’optimisation du cache et du reverse proxy, notamment avec Varnish et Redis. Vous réaliserez les tests, contribuerez aux revues de code et aux bonnes pratiques, documenterez les développements et partagerez vos connaissances avec l’équipe. Vous prendrez part aux cérémonies Agile. La mission est prévue pour trois mois, renouvelable, avec une présence sur site selon les besoins et au moins équivalente à 50 % du temps de la prestation. Compétences clés / Ce que nous recherchons Plus de 5 ans d’expérience significative en développement back-end. Maîtrise de Node.js 24, NestJS, Express, Git et des pratiques collaboratives. Solide pratique de l’architecture applicative, de la conception orientée objet et des principes SOLID. Maîtrise de Varnish, des stratégies de cache, des tests unitaires et d’intégration (Jest ou Vitest) et du TDD. Connaissance de RabbitMQ, Redis ou équivalent, des architectures hexagonales ou clean architecture, des microservices et de Docker. Le français est requis. Kubernetes, les environnements média à forte audience, Elasticsearch et les CDN sont appréciés. Expérience obligatoire dans les médias 2 jours présentiel Ile de France",
+      "company": "Freelance Republik",
+      "source": "freelancerepublik",
+      "source_url": "https://www.freelancerepublik.com/missions/developpeur-back-end-node-js-f-h-7d076c53",
+      "url": "https://www.freelancerepublik.com/missions/developpeur-back-end-node-js-f-h-7d076c53",
+      "contract": "Freelance",
+      "language": "fr",
+      "location": "Paris, Paris, France",
+      "published_at": "2026-10-15",
+      "valid_through": null,
+      "fetched_at": "2026-10-30T15:28:59.661287+00:00",
+      "availability_status": "unverified",
+      "experience_min": null,
+      "days_ago": 15,
+      "opportunity_priority": 45,
+      "opportunity_reasons": [
+        "Freelance",
+        "Hebergement possible : Paris / Lyon / Lille"
+      ],
+      "score": 0,
+      "matched_skills": [
+        "Docker",
+        "Kubernetes"
+      ],
+      "fit_status": "review",
+      "fit_reasons": [
+        "Lieu accessible depuis Paris, Lyon ou Lille",
+        "Compétences attestées : Docker, Kubernetes"
+      ],
+      "fit_gaps": [
+        "Compétences du titre non attestées : node.js",
+        "Technologies demandées non attestées : node.js",
+        "Expérience minimale non précisée"
+      ],
+      "id": 90,
+      "first_seen_at": "2026-10-30T16:33:04.542344",
+      "last_seen_at": "2026-10-30T16:33:04.542344"
+    },
+    {
+      "title": "Développeur Python Quant - Risque de crédit - F/H",
+      "company": "INGENIANCE",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-python/developpeur-python-quant-risque-de-credit-f-h",
+      "source_url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-python/developpeur-python-quant-risque-de-credit-f-h",
+      "source": "freework",
+      "contract": "Freelance",
+      "description": "Nous recherchons pour une mission longue chez notre client secteur banque/finance en région parisienne un(e) Développeur Python Quant spécialisé(e) en risque de crédit. Le contexte : un programme de modernisation de l'environnement de modélisation du risque de crédit. Les outils quantitatifs, longtemps bâtis sur SAS, migrent vers Python. Vous contribuez à une bibliothèque partagée, utilisée par plusieurs équipes de modélisation. Vos missions : - Identifier les fonctionnalités de modélisation mutualisables entre équipes. - Concevoir un package Python modulaire et réutilisable. - Développer des implémentations standardisées de composants quantitatifs et de traitement de données. - Mettre en place des tests unitaires, d'intégration et de non-régression. - Construire la chaîne CI/CD, le versioning et la publication du package. - Rédiger la documentation technique et utilisateur, avec des exemples concrets. - Accompagner les modélisateurs dans l'adoption de la bibliothèque. - Garantir la maintenabilité et l'évolutivité du code sur la durée. Vous rejoignez Ingéniance en CDI et intégrez une communauté d'experts en finance et en risques. Ref : O-HJWUX",
+      "location": "Paris, France",
+      "remote": "none",
+      "salary": "",
+      "experience_min": null,
+      "published_at": "2026-10-29",
+      "fetched_at": "2026-10-30T15:29:02.942182+00:00",
+      "availability_status": "unverified",
+      "language": "fr",
+      "days_ago": 1,
+      "opportunity_priority": 43,
+      "opportunity_reasons": [
+        "Freelance",
+        "Hebergement possible : Paris / Lyon / Lille"
+      ],
+      "location_tier": "T1",
+      "score": 100,
+      "matched_skills": [
+        "Python"
+      ],
+      "fit_status": "review",
+      "fit_reasons": [
+        "Lieu accessible depuis Paris, Lyon ou Lille",
+        "Compétences attestées : Python"
+      ],
+      "fit_gaps": [
+        "Rythme de présence à confirmer",
+        "Expérience minimale non précisée",
+        "Ouverture et conditions à confirmer sur la fiche source"
+      ],
+      "id": 104,
+      "first_seen_at": "2026-10-30T16:33:04.542344",
+      "last_seen_at": "2026-10-30T16:33:04.542344"
+    },
+    {
+      "title": "Ingénieur DevOps infrastructure ",
+      "company": "Etixway",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/ingenieur-devops-cloud/ingenieur-devops-infrastructure-4",
+      "source_url": "https://www.free-work.com/fr/tech-it/job-mission/ingenieur-devops-cloud/ingenieur-devops-infrastructure-4",
+      "source": "freework",
+      "contract": "Freelance",
+      "description": "Pour l'un de nos clients, nous recherchons un profil d'ingénieur DevOps orienté infrastructure pour l'accompagner dans son projet de transformation. ·       Concevoir et mettre en œuvre des plateformes d'Intégration Continue (CI/CD) ·       Remise à jour de l’infrastructure de l’application InaMediaPro avec migration sur Ansible, Alma Linux et correction ·       Implémenter des outils de configuration et d'automatisation pour industrialiser les processus de déploiement ·       Analyser et résoudre les anomalies liées à la performance et à la scalabilité des systèmes ·       Elaborer les preuves de concepts, les tests et/ou maquettes à vérifier et réaliser l'étude d'impact sur l'architecture existante ou prévisionnelle pour tout nouveau projet ou toute nouvelle technologie ·       Procéder à l'analyse technique, préconiser des choix techniques dans son domaine d'activité et proposer des solutions pour améliorer continuellement la disponibilité des produits afin de les rendre résistants aux défaillances",
+      "location": "Bry-sur-Marne, Île-de-France",
+      "remote": "",
+      "salary": "500-600 €",
+      "experience_min": null,
+      "published_at": "2026-10-26",
+      "fetched_at": "2026-10-30T15:29:08.588379+00:00",
+      "availability_status": "unverified",
+      "language": "fr",
+      "days_ago": 4,
+      "opportunity_priority": 43,
+      "opportunity_reasons": [
+        "Freelance",
+        "Hebergement possible : Paris / Lyon / Lille"
+      ],
+      "location_tier": "T1",
+      "score": 100,
+      "matched_skills": [
+        "Ansible"
+      ],
+      "fit_status": "review",
+      "fit_reasons": [
+        "Lieu accessible depuis Paris, Lyon ou Lille",
+        "Compétences attestées : Ansible"
+      ],
+      "fit_gaps": [
+        "Rythme de présence à confirmer",
+        "Expérience minimale non précisée",
+        "Ouverture et conditions à confirmer sur la fiche source"
+      ],
+      "id": 106,
+      "first_seen_at": "2026-10-30T16:33:04.542344",
+      "last_seen_at": "2026-10-30T16:33:04.542344"
+    },
+    {
+      "source": "linkedin",
+      "title": "Software Engineer Python - Freelance",
+      "company": "LITY",
+      "url": "https://fr.linkedin.com/jobs/view/software-engineer-python-freelance-at-lity-4483543704",
+      "location": "Paris et périphérie",
+      "contract": "Freelance",
+      "days_ago": 4,
+      "salary": "",
+      "description": "<p><strong>L'entreprise</strong></p><p>Acteur majeur de la gestion d'actifs, évoluant dans un environnement technologique exigeant où collaborent des centaines de PhD, Quants, Data Scientists et Software Engineers.</p><p>Leur enjeu ? <strong>Faire évoluer et industrialiser leur écosystème de développement</strong>, en construisant des outils et bibliothèques partagés qui facilitent le quotidien des équipes techniques.</p><p>Dans ce contexte, ils recherchent un <strong>Software Engineer Python en Freelance</strong> pour renforcer leur équipe IT Core Foundations et contribuer à la modernisation de leur infrastructure de développement.</p><p><br></p><p><strong>La mission</strong></p><ul><li>Concevoir et développer des <strong>outils de développement (SDLC) et librairies Python partagées</strong>, utilisés par des centaines d'ingénieurs et chercheurs.</li><li>Moderniser les <strong>pipelines CI/CD et les environnements Python</strong> : Git, uv, micromamba, rattler-build, kaniko.</li><li>I",
+      "remote": "",
+      "experience_min": 0,
+      "opportunity_priority": 43,
+      "opportunity_reasons": [
+        "Freelance",
+        "Hebergement possible : Paris / Lyon / Lille"
+      ],
+      "location_tier": "T1",
+      "score": 93,
+      "matched_skills": [
+        "Python"
+      ],
+      "fit_status": "review",
+      "fit_reasons": [
+        "Lieu accessible depuis Paris, Lyon ou Lille",
+        "Compétences attestées : Python"
+      ],
+      "fit_gaps": [
+        "Rythme de présence à confirmer",
+        "Expérience minimale non précisée",
+        "Ouverture et conditions à confirmer sur la fiche source"
+      ],
+      "id": 9,
+      "published_at": "2026-10-26",
+      "first_seen_at": "2026-10-30T16:33:04.542344",
+      "last_seen_at": "2026-10-30T16:33:04.542344"
+    },
+    {
+      "source": "francetravail",
+      "title": "Développeur Python  Orchestrateur de cloud privé (IT) / Freelance (H/F)",
+      "company": "",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/8134184",
+      "location": "Paris",
+      "contract": "Freelance",
+      "days_ago": 9,
+      "salary": "",
+      "description": "Pour un projet musical professionnel, nous recherchons un(e) violoncelliste pour participer à l'enregistrement de plusieurs chansons originales composées par Yorgos Karamitros, compositeur et...",
+      "remote": "",
+      "experience_min": 0,
+      "opportunity_priority": 43,
+      "opportunity_reasons": [
+        "Freelance",
+        "Hebergement possible : Paris / Lyon / Lille"
+      ],
+      "location_tier": "T1",
+      "score": 62,
+      "matched_skills": [
+        "Python"
+      ],
+      "fit_status": "review",
+      "fit_reasons": [
+        "Lieu accessible depuis Paris, Lyon ou Lille",
+        "Compétences attestées : Python"
+      ],
+      "fit_gaps": [
+        "Rythme de présence à confirmer",
+        "Expérience minimale non précisée",
+        "Ouverture et conditions à confirmer sur la fiche source"
+      ],
+      "id": 12,
+      "published_at": "2026-10-21",
+      "first_seen_at": "2026-10-30T16:33:04.542344",
+      "last_seen_at": "2026-10-30T16:33:04.542344"
+    },
+    {
+      "source": "francetravail",
+      "title": "Développeur Python IT Innovation (AI-Native Developer) (IT) / Freelance (H/F)",
+      "company": "",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/7810892",
+      "location": "Paris",
+      "contract": "Freelance",
+      "days_ago": 21,
+      "salary": "",
+      "description": "Vous aurez la responsabilité de gérer le parc informatique et téléphonique de nos sites de Rueil-Malmaison, Bron et de nos collaborateurs itinérants et exercerez les missions suivantes :\n\n * Assurer...",
+      "remote": "",
+      "experience_min": 0,
+      "opportunity_priority": 43,
+      "opportunity_reasons": [
+        "Freelance",
+        "Hebergement possible : Paris / Lyon / Lille"
+      ],
+      "location_tier": "T1",
+      "score": 54,
+      "matched_skills": [
+        "Python"
+      ],
+      "fit_status": "review",
+      "fit_reasons": [
+        "Lieu accessible depuis Paris, Lyon ou Lille",
+        "Compétences attestées : Python"
+      ],
+      "fit_gaps": [
+        "Rythme de présence à confirmer",
+        "Expérience minimale non précisée",
+        "Ouverture et conditions à confirmer sur la fiche source"
+      ],
+      "id": 67,
+      "published_at": "2026-10-09",
+      "first_seen_at": "2026-10-30T16:33:04.542344",
+      "last_seen_at": "2026-10-30T16:33:04.542344"
+    },
+    {
+      "source": "francetravail",
+      "title": "Développeur Backend Java Spring / JBoss (H/F) (IT) / Freelance",
+      "company": "",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/7564527",
+      "location": "Paris",
+      "contract": "Freelance",
+      "days_ago": 29,
+      "salary": "",
+      "description": "Vous aurez la responsabilité de gérer le parc informatique et téléphonique de nos sites de Rueil-Malmaison, Bron et de nos collaborateurs itinérants et exercerez les missions suivantes :\n\n * Assurer...",
+      "remote": "",
+      "experience_min": 0,
+      "opportunity_priority": 43,
+      "opportunity_reasons": [
+        "Freelance",
+        "Hebergement possible : Paris / Lyon / Lille"
+      ],
+      "location_tier": "T1",
+      "score": 77,
+      "matched_skills": [
+        "Java"
+      ],
+      "fit_status": "review",
+      "fit_reasons": [
+        "Lieu accessible depuis Paris, Lyon ou Lille",
+        "Compétences attestées : Java"
+      ],
+      "fit_gaps": [
+        "Rythme de présence à confirmer",
+        "Expérience minimale non précisée",
+        "Ouverture et conditions à confirmer sur la fiche source"
+      ],
+      "id": 72,
+      "published_at": "2026-10-01",
+      "first_seen_at": "2026-10-30T16:33:04.542344",
+      "last_seen_at": "2026-10-30T16:33:04.542344"
+    },
+    {
+      "source": "francetravail",
+      "title": "Développeur Python / PL/SQL & IA (IT) / Freelance (H/F)",
+      "company": "",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/7563996",
+      "location": "Paris",
+      "contract": "Freelance",
+      "days_ago": 29,
+      "salary": "",
+      "description": "Vous aurez la responsabilité de gérer le parc informatique et téléphonique de nos sites de Rueil-Malmaison, Bron et de nos collaborateurs itinérants et exercerez les missions suivantes :\n\n * Assurer...",
+      "remote": "",
+      "experience_min": 0,
+      "opportunity_priority": 43,
+      "opportunity_reasons": [
+        "Freelance",
+        "Hebergement possible : Paris / Lyon / Lille"
+      ],
+      "location_tier": "T1",
+      "score": 74,
+      "matched_skills": [
+        "Python"
+      ],
+      "fit_status": "review",
+      "fit_reasons": [
+        "Lieu accessible depuis Paris, Lyon ou Lille",
+        "Compétences attestées : Python"
+      ],
+      "fit_gaps": [
+        "Rythme de présence à confirmer",
+        "Expérience minimale non précisée",
+        "Ouverture et conditions à confirmer sur la fiche source"
+      ],
+      "id": 74,
+      "published_at": "2026-10-01",
+      "first_seen_at": "2026-10-30T16:33:04.542344",
+      "last_seen_at": "2026-10-30T16:33:04.542344"
+    },
+    {
+      "source": "francetravail",
+      "title": "Développeur Python-Linux-SQL (IT) / Freelance (H/F)",
+      "company": "",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/7563745",
+      "location": "Paris",
+      "contract": "Freelance",
+      "days_ago": 29,
+      "salary": "",
+      "description": "Vous aurez la responsabilité de gérer le parc informatique et téléphonique de nos sites de Rueil-Malmaison, Bron et de nos collaborateurs itinérants et exercerez les missions suivantes :\n\n * Assurer...",
+      "remote": "",
+      "experience_min": 0,
+      "opportunity_priority": 43,
+      "opportunity_reasons": [
+        "Freelance",
+        "Hebergement possible : Paris / Lyon / Lille"
+      ],
+      "location_tier": "T1",
+      "score": 64,
+      "matched_skills": [
+        "Python"
+      ],
+      "fit_status": "review",
+      "fit_reasons": [
+        "Lieu accessible depuis Paris, Lyon ou Lille",
+        "Compétences attestées : Python"
+      ],
+      "fit_gaps": [
+        "Rythme de présence à confirmer",
+        "Expérience minimale non précisée",
+        "Ouverture et conditions à confirmer sur la fiche source"
+      ],
+      "id": 76,
+      "published_at": "2026-10-01",
+      "first_seen_at": "2026-10-30T16:33:04.542344",
+      "last_seen_at": "2026-10-30T16:33:04.542344"
+    },
+    {
+      "title": "Développeur Web React JS / Next JS – H/F",
+      "company": "STORM GROUP",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-front-end-javascript-node-react-angular-vue/developpeur-web-react-js-next-js-h-f-1",
+      "source_url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-front-end-javascript-node-react-angular-vue/developpeur-web-react-js-next-js-h-f-1",
+      "source": "freework",
+      "contract": "Freelance",
+      "description": "#StormYourCareer ✨ Rejoins STORM GROUP et construis ta carrière avec nous ! Réinvente l’interface de nos clients Nous recherchons un(e) Développeur(se) Web React JS et Next JS pour rejoindre notre équipe « WEB » et accompagner un projet de transformation technologique de grande envergure. Ton rôle sera central : assurer la maintenance évolutive du portail internet tout en pilotant la migration stratégique d’un socle historique PHP (Symfony) vers une architecture moderne et performante sous React et Next JS. Ton futur environnement Tu intégreras un département structuré et mature, organisé en deux pôles Agiles (WEB & MOBILE). Au sein de l’équipe WEB — une équipe pluridisciplinaire de 18 personnes incluant PO, Techlead, Testeurs et UX/UI Designers — tu évolueras dans un cadre de développement exigeant avec des sprints de 3 semaines. C’est l’opportunité idéale pour travailler sur un produit à fort trafic, où la qualité du code et l’optimisation des performances (SSR/SSG) sont au cœur de chaque livraison. Tes missions clés Conception & Développement Modern Front-end : Concevoir et développer les nouvelles fonctionnalités du portail en respectant l’architecture définie par le Techlead. Participer activement à la migration progressive des pages historiques vers la nouvelle stack React/Next JS. Assurer la maintenance corrective et évolutive du site pour garantir une expérience utilisateur sans couture. Garantir l’implémentation fidèle des designs fournis par l’équipe UX/UI tout en optimisant le rendu et l’accessibilité. Cycle de Vie & Qualité Logicielle : S’impliquer dans les rituels Scrum (Daily, Refinement, Review, Retrospective) pour assurer le delivery des User Stories. Prendre en charge le cycle complet du code : développement en TypeScript, versioning sous Git, commit et merge via GitLab. Veiller au respect des standards de qualité via les outils de contrôle de code et les tests d’intégration. Documentation & Pilotage Technique : Rédiger les documents de conception technique détaillés au sein de l’outil Confluence pour assurer la traçabilité des solutions. Assurer la mise à jour rigoureuse des tickets et le suivi d’avancement des tâches dans JIRA. Collaborer étroitement avec les testeurs et les PO pour sécuriser les mises en production régulières. Ton profil Formation : Diplôme d’Ingénieur ou Bac+5 spécialisé en informatique ou développement web. Expérience : Tu justifies d’une expérience réussie sur un poste similaire, idéalement dans un contexte de migration applicative ou sur des projets à forte composante Agile. Expertise Technique Impérative : Maîtrise avancée des langages JavaScript et TypeScript . Expertise confirmée sur les frameworks React JS et Next JS . Solide connaissance de la chaîne d’intégration continue (CI) : Git, GitLab, SonarQube, Nexus, Docker . Méthodologie & Outils : Maîtrise des méthodologies Agile (Scrum) . Utilisation quotidienne des outils de collaboration Jira et Confluence . Langues : Anglais professionnel opérationnel. Tes atouts Esprit d’Équipe et Collaboration : Capacité à travailler au sein d’une équipe nombreuse et à interagir avec des métiers variés (UX, Test, Product). Rigueur et Discipline : Grande attention portée à la documentation technique et au respect des consignes d’architecture du Techlead. Capacité d’Adaptation : Aisance pour passer d’un environnement legacy à des technologies de pointe tout en maintenant une productivité constante. Nos avantages Remboursement des titres de transport à hauteur de 75% . Tickets restaurant pris en charge par STORM GROUP à hauteur de 50% ( 10,5€ / jour ). Accès Gymlib / Wellpass (sport et bien-être). Contrat Santé / Prévoyance mis en place auprès de la compagnie Alan. Formation continue : Accès à Udemy Business . Prime de cooptation, prime d’intéressement et de participation. Deux à trois jours de télétravail par semaine. 5 raisons de nous rejoindre Parcours sur mesure : Co-construis une trajectoire professionnelle unique, adaptée à tes ambitions. Missions Stratégiques : Interviens sur des projets d’envergure, en parfaite cohérence avec ton expertise. Suivi Dédié : Bénéficie d’un pilotage annuel structuré pour garantir ta progression continue. Excellence Continue : Développe tes compétences au quotidien au sein d’un écosystème exigeant. Performance Durable : Évolue dans un cadre où l’exigence métier respecte ton équilibre de vie. Notre processus de sélection Échange introductif avec un chargé de recrutement. Entretien métier avec évaluation technique approfondie. Rencontre finale pour validation du fit et projection sur la mission. Storm Group encourage une culture inclusive et multiculturelle où la diversité des profils nourrit notre intelligence collective. En rejoignant la Storm Team, tu intègres un écosystème engagé qui place le développement de tes talents au cœur de sa stratégie, tout en agissant concrètement pour la solidarité et la réduction de l'empreinte environnementale, aussi bien au sein de nos bureaux que dans les projets d'envergure que nous menons chez nos clients.",
+      "location": "75002, Paris, Île-de-France",
+      "remote": "partial",
+      "salary": "450-550 €",
+      "experience_min": null,
+      "published_at": "2026-10-29",
+      "fetched_at": "2026-10-30T15:29:06.172702+00:00",
+      "availability_status": "unverified",
+      "language": "fr",
+      "days_ago": 1,
+      "opportunity_priority": 42,
+      "opportunity_reasons": [
+        "Freelance",
+        "Hebergement possible : Paris / Lyon / Lille"
+      ],
+      "location_tier": "T1",
+      "score": 100,
+      "matched_skills": [
+        "React",
+        "TypeScript",
+        "Docker",
+        "GitLab"
+      ],
+      "fit_status": "review",
+      "fit_reasons": [
+        "Lieu accessible depuis Paris, Lyon ou Lille",
+        "Compétences attestées : React, TypeScript, Docker, GitLab"
+      ],
+      "fit_gaps": [
+        "Technologies demandées non attestées : php, symfony",
+        "Expérience minimale non précisée",
+        "Ouverture et conditions à confirmer sur la fiche source"
+      ],
+      "id": 110,
+      "first_seen_at": "2026-10-30T16:33:04.542344",
+      "last_seen_at": "2026-10-30T16:33:04.542344"
+    },
+    {
+      "title": "AI Engineer spécialisé en GenAI et agents  python  '480 e par j",
+      "company": "BI SOLUTIONS",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-python/ai-engineer-specialise-en-genai-et-agents-python-480-e-par-j",
+      "source_url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-python/ai-engineer-specialise-en-genai-et-agents-python-480-e-par-j",
+      "source": "freework",
+      "contract": "Freelance",
+      "description": "AI Engineer spécialisé en GenAI et agents  python  '480 e par j 3 ans minimum hors stages et alternances. Python, GCP/Vertex AI, RAG et agents. Expérience concrète de mise en production GenAI indispensable. Avoir une expérience significative dans des grands comptes, rigoureux Bonnes expériences en data . Python, GCP/Vertex AI, RAG et agents. Expérience concrète de mise en production GenAI Bonne capacité d'adaptation excellente expression orale et ecrite. Mission en région Parisienne , avec des deplacements en provinces une fois par semaine exceptionnellement '480 e par jour",
+      "location": "Île-de-France, France",
+      "remote": "partial",
+      "salary": "400-480 €",
+      "experience_min": null,
+      "published_at": "2026-10-26",
+      "fetched_at": "2026-10-30T15:29:01.652287+00:00",
+      "availability_status": "unverified",
+      "language": "fr",
+      "days_ago": 4,
+      "opportunity_priority": 40,
+      "opportunity_reasons": [
+        "Freelance",
+        "Hebergement possible : Paris / Lyon / Lille"
+      ],
+      "score": 0,
+      "matched_skills": [
+        "Python",
+        "RAG"
+      ],
+      "fit_status": "review",
+      "fit_reasons": [
+        "Lieu accessible depuis Paris, Lyon ou Lille",
+        "Compétences attestées : Python, RAG"
+      ],
+      "fit_gaps": [
+        "Technologies demandées non attestées : gcp",
+        "Expérience minimale non précisée",
+        "Ouverture et conditions à confirmer sur la fiche source"
+      ],
+      "id": 111,
+      "first_seen_at": "2026-10-30T16:33:04.542344",
+      "last_seen_at": "2026-10-30T16:33:04.542344"
+    },
+    {
+      "source": "francetravail",
+      "title": "DÉVELOPPEUR FULLSTACK (Java / Spring Boot / Angular) (IT) / Freelance (H/F)",
+      "company": "",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/8029342",
+      "location": "Île-De-France",
+      "contract": "Freelance",
+      "days_ago": 12,
+      "salary": "",
+      "description": "Chez Fifteen, nous concevons et déployons des services de vélos partagés à l'échelle internationale, alliant vélos électriques connectés, exploitation en temps réel et applications...",
+      "remote": "",
+      "experience_min": 0,
+      "opportunity_priority": 39,
+      "opportunity_reasons": [
+        "Freelance",
+        "Hebergement possible : Paris / Lyon / Lille"
+      ],
+      "location_tier": "T1",
+      "score": 100,
+      "matched_skills": [
+        "Java",
+        "Spring Boot"
+      ],
+      "fit_status": "review",
+      "fit_reasons": [
+        "Lieu accessible depuis Paris, Lyon ou Lille",
+        "Compétences attestées : Java, Spring Boot"
+      ],
+      "fit_gaps": [
+        "Rythme de présence à confirmer",
+        "Compétences du titre non attestées : Angular",
+        "Expérience minimale non précisée",
+        "Ouverture et conditions à confirmer sur la fiche source"
+      ],
+      "id": 1,
+      "published_at": "2026-10-18",
+      "first_seen_at": "2026-10-30T16:33:04.542344",
+      "last_seen_at": "2026-10-30T16:33:04.542344"
+    },
+    {
+      "source": "francetravail",
+      "title": "Développeur backend Java Spring Boot Kafka (IT) / Freelance (H/F)",
+      "company": "",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/7777649",
+      "location": "Île-De-France",
+      "contract": "Freelance",
+      "days_ago": 22,
+      "salary": "",
+      "description": "Vous aurez la responsabilité de gérer le parc informatique et téléphonique de nos sites de Rueil-Malmaison, Bron et de nos collaborateurs itinérants et exercerez les missions suivantes :\n\n * Assurer...",
+      "remote": "",
+      "experience_min": 0,
+      "opportunity_priority": 39,
+      "opportunity_reasons": [
+        "Freelance",
+        "Hebergement possible : Paris / Lyon / Lille"
+      ],
+      "location_tier": "T1",
+      "score": 100,
+      "matched_skills": [
+        "Java",
+        "Spring Boot"
+      ],
+      "fit_status": "review",
+      "fit_reasons": [
+        "Lieu accessible depuis Paris, Lyon ou Lille",
+        "Compétences attestées : Java, Spring Boot"
+      ],
+      "fit_gaps": [
+        "Rythme de présence à confirmer",
+        "Compétences du titre non attestées : Kafka",
+        "Expérience minimale non précisée",
+        "Ouverture et conditions à confirmer sur la fiche source"
+      ],
+      "id": 63,
+      "published_at": "2026-10-08",
+      "first_seen_at": "2026-10-30T16:33:04.542344",
+      "last_seen_at": "2026-10-30T16:33:04.542344"
+    },
+    {
+      "source": "francetravail",
+      "title": "Développeur Python / DevOps  FastAPI & OpenShift (IT) / Freelance (H/F)",
+      "company": "",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/7563951",
+      "location": "Île-De-France",
+      "contract": "Freelance",
+      "days_ago": 29,
+      "salary": "",
+      "description": "L'académie de Versailles recrute 1 professeur contractuel pour enseigner l'informatique de gestion en classe de terminale STMG option SIG, \"Systèmes d'information de gestion\". \n\nLa spécialité prépare...",
+      "remote": "",
+      "experience_min": 0,
+      "opportunity_priority": 39,
+      "opportunity_reasons": [
+        "Freelance",
+        "Hebergement possible : Paris / Lyon / Lille"
+      ],
+      "location_tier": "T1",
+      "score": 94,
+      "matched_skills": [
+        "Python",
+        "OpenShift"
+      ],
+      "fit_status": "review",
+      "fit_reasons": [
+        "Lieu accessible depuis Paris, Lyon ou Lille",
+        "Compétences attestées : Python, OpenShift"
+      ],
+      "fit_gaps": [
+        "Rythme de présence à confirmer",
+        "Compétences du titre non attestées : FastAPI",
+        "Expérience minimale non précisée",
+        "Ouverture et conditions à confirmer sur la fiche source"
+      ],
+      "id": 64,
+      "published_at": "2026-10-01",
+      "first_seen_at": "2026-10-30T16:33:04.542344",
+      "last_seen_at": "2026-10-30T16:33:04.542344"
+    },
+    {
+      "title": "Software/Python Developer",
+      "company": "Phaidon London- Glocomms",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-python/software-python-developer",
+      "source_url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-python/software-python-developer",
+      "source": "freework",
+      "contract": "Freelance",
+      "description": "Développement de Produits Logiciels en Python Nous recherchons un(e) Ingénieur Logiciel expérimenté(e) disposant d'une solide expertise en développement Python ainsi que d'une bonne maîtrise des architectures cloud sur AWS . Le candidat retenu jouera un rôle clé dans la conception, le développement et la livraison d'applications évolutives, tout en contribuant aux décisions d'architecture tout au long du cycle de vie du développement logiciel. Responsabilités Principales Concevoir, développer et maintenir des applications de niveau entreprise en Python. Participer à la conception des solutions et aux discussions d'architecture logicielle. Développer des applications évolutives, résilientes et sécurisées déployées sur AWS. Collaborer étroitement avec les Product Owners, Architectes et équipes Infrastructure afin de définir les solutions techniques. Animer des sessions de conception technique et contribuer aux feuilles de route d'architecture. Développer et maintenir les pipelines CI/CD ainsi que les frameworks de tests automatisés. Réaliser des revues de code, accompagner les développeurs et promouvoir les bonnes pratiques d'ingénierie. Garantir que les solutions sont sécurisées, maintenables et conformes aux standards d'architecture. Contribuer à l'ensemble du cycle de vie du développement logiciel (SDLC), depuis la collecte des besoins jusqu'au déploiement et au support des applications.",
+      "location": "Île-de-France, France",
+      "remote": "partial",
+      "salary": "400-560 €",
+      "experience_min": null,
+      "published_at": "2026-10-27",
+      "fetched_at": "2026-10-30T15:29:01.459524+00:00",
+      "availability_status": "unverified",
+      "language": "fr",
+      "days_ago": 3,
+      "opportunity_priority": 35,
+      "opportunity_reasons": [
+        "Freelance",
+        "Hebergement possible : Paris / Lyon / Lille"
+      ],
+      "location_tier": "T1",
+      "score": 97,
+      "matched_skills": [
+        "Python"
+      ],
+      "fit_status": "review",
+      "fit_reasons": [
+        "Lieu accessible depuis Paris, Lyon ou Lille",
+        "Compétences attestées : Python"
+      ],
+      "fit_gaps": [
+        "Technologies demandées non attestées : aws",
+        "Expérience minimale non précisée",
+        "Ouverture et conditions à confirmer sur la fiche source"
+      ],
+      "id": 114,
+      "first_seen_at": "2026-10-30T16:33:04.542344",
+      "last_seen_at": "2026-10-30T16:33:04.542344"
+    },
+    {
+      "title": "Python full stack et DevOps (H/F)",
+      "company": "Cherry Pick",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-python/python-full-stack-et-devops-h-f",
+      "source_url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-python/python-full-stack-et-devops-h-f",
+      "source": "freework",
+      "contract": "Freelance",
+      "description": "Le contexte L'équipe Operations Technology est au cœur des activités de trading et de gestion d'actifs du client. Elle couvre trois périmètres : la gestion opérationnelle (tenue de position, gestion des pools de trading, calcul des NAV), le reporting et la conformité (rapports de performance, contrôle interne, réconciliation avec les contreparties), et un rôle transversal sur tous les projets stratégiques. Un membre clé de l'équipe étant absent depuis plusieurs semaines, le fonds cherche un prestataire pour assurer la continuité des opérations et faire avancer les chantiers en cours. La mission Vous rejoignez l'équipe dans une logique de modernisation technologique : un important projet de refonte des outils de suivi est lancé, et vous en êtes un contributeur clé. Contribuer activement à l'avancement de la refonte des outils de suivi des opérations Apporter une expertise technique et DevOps (CI/CD Jenkins, déploiements AWS) Contribuer à la réduction de la dette technique Assurer la continuité des activités de l'équipe pendant l'absence d'un de ses membres Travailler au plus près des sujets métier : positions, NAV, reporting, réconciliations",
+      "location": "Paris, France",
+      "remote": "partial",
+      "salary": "",
+      "experience_min": null,
+      "published_at": "2026-10-27",
+      "fetched_at": "2026-10-30T15:29:01.589399+00:00",
+      "availability_status": "unverified",
+      "language": "fr",
+      "days_ago": 3,
+      "opportunity_priority": 35,
+      "opportunity_reasons": [
+        "Freelance",
+        "Hebergement possible : Paris / Lyon / Lille"
+      ],
+      "location_tier": "T1",
+      "score": 100,
+      "matched_skills": [
+        "Python"
+      ],
+      "fit_status": "review",
+      "fit_reasons": [
+        "Lieu accessible depuis Paris, Lyon ou Lille",
+        "Compétences attestées : Python"
+      ],
+      "fit_gaps": [
+        "Technologies demandées non attestées : aws",
+        "Expérience minimale non précisée",
+        "Ouverture et conditions à confirmer sur la fiche source"
+      ],
+      "id": 113,
+      "first_seen_at": "2026-10-30T16:33:04.542344",
+      "last_seen_at": "2026-10-30T16:33:04.542344"
+    },
+    {
+      "title": "Développeur Full Stack Go / React (Master Data)",
+      "company": "Mindquest",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-front-end-javascript-node-react-angular-vue/developpeur-full-stack-go-react-master-data",
+      "source_url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-front-end-javascript-node-react-angular-vue/developpeur-full-stack-go-react-master-data",
+      "source": "freework",
+      "contract": "Freelance",
+      "description": "Concevoir et faire évoluer les parcours de création, de modification et d’édition des comptes clients. Intégrer des fournisseurs de données externes : vérification de TVA, identifiants d’entreprise et registres officiels. Traduire les besoins métiers en solutions techniques et participer à l’ensemble du cycle de vie des services : analyse, conception, développement et exploitation. Garantir la continuité de service et accompagner le déploiement du référentiel dans les filiales internationales. Prendre en compte les exigences légales et de conformité, notamment NIS2 et la facturation électronique.",
+      "location": "France",
+      "remote": "partial",
+      "salary": "400-450 €",
+      "experience_min": null,
+      "published_at": "2026-10-22",
+      "fetched_at": "2026-10-30T15:29:06.181290+00:00",
+      "availability_status": "unverified",
+      "language": "fr",
+      "days_ago": 8,
+      "opportunity_priority": 34,
+      "opportunity_reasons": [
+        "Freelance"
+      ],
+      "location_tier": "T3",
+      "score": 64,
+      "matched_skills": [
+        "React"
+      ],
+      "fit_status": "review",
+      "fit_reasons": [
+        "Compétences attestées : React"
+      ],
+      "fit_gaps": [
+        "Lieu exact ou accès depuis la France à confirmer",
+        "Compétences du titre non attestées : go",
+        "Expérience minimale non précisée",
+        "Ouverture et conditions à confirmer sur la fiche source"
+      ],
+      "id": 107,
+      "first_seen_at": "2026-10-30T16:33:04.542344",
+      "last_seen_at": "2026-10-30T16:33:04.542344"
+    },
+    {
+      "source": "francetravail",
+      "title": "Développeur Full Stack Python / Angular H/F (IT) / Freelance",
+      "company": "",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/7562879",
+      "location": "Île-De-France",
+      "contract": "Freelance",
+      "days_ago": 29,
+      "salary": "",
+      "description": "#EnsemblePlusLoin \nDassault Aviation est un groupe aéronautique français, concepteur et fabricant d'avions militaires, d'avions d'affaires et de systèmes spatiaux. \nArchitecte du futur, le Groupe est...",
+      "remote": "",
+      "experience_min": 0,
+      "opportunity_priority": 34,
+      "opportunity_reasons": [
+        "Freelance",
+        "Hebergement possible : Paris / Lyon / Lille"
+      ],
+      "location_tier": "T1",
+      "score": 87,
+      "matched_skills": [
+        "Python"
+      ],
+      "fit_status": "review",
+      "fit_reasons": [
+        "Lieu accessible depuis Paris, Lyon ou Lille",
+        "Compétences attestées : Python"
+      ],
+      "fit_gaps": [
+        "Rythme de présence à confirmer",
+        "Compétences du titre non attestées : Angular",
+        "Expérience minimale non précisée",
+        "Ouverture et conditions à confirmer sur la fiche source"
+      ],
+      "id": 81,
+      "published_at": "2026-10-01",
+      "first_seen_at": "2026-10-30T16:33:04.542344",
+      "last_seen_at": "2026-10-30T16:33:04.542344"
+    },
+    {
+      "source": "linkedin",
+      "title": "Freelance Full-Stack Developer | Django | AI Products | Python & LLM Integration",
+      "company": "Jobgether",
+      "url": "https://fr.linkedin.com/jobs/view/freelance-full-stack-developer-django-ai-products-python-llm-integration-at-jobgether-4482593923",
+      "location": "France",
+      "contract": "Freelance",
+      "days_ago": 1,
+      "salary": "",
+      "description": "Freelance Full-Stack Developer | Django | AI Products | Python & LLM Integration\nJobgether\nFrance\nPostuler\nFreelance Full-Stack Developer | Django | AI Products | Python & LLM Integration\nJobgether\nFrance\nil y a 1 jour\nFaites partie des 25 premiers candidats\nDécouvrez qui Jobgether a recruté pour ce poste\nPostuler\nEnregistrer\nSignaler cette offre d’emploi\nUtilisez l’IA pour évaluer si votre profil correspond\nObtenez des conseils générés par l’IA sur cette offre d‘emploi et d’autres fonctionnalités exclusives.\nMon profil convient-il bien pour ce poste ?\nPersonnaliser mon CV\nIdentifiez-vous pour accéder à des conseils générés par l’IA\nE-mail ou téléphone\nMot de passe\nAfficher\nMot de passe oublié ?\nS’identifier\nS’identifier avec un e-mail\nou\nNouveau sur LinkedIn ?\nInscrivez-vous maintenant\nEn cliquant sur Continuer pour vous inscrire ou vous identifier, vous acceptez les\nConditions d’utilisation\n, la\nPolitique de confidentialité\net la\nPolitique relative aux cookies\nde LinkedIn.\nIdentifiez",
+      "remote": "",
+      "experience_min": 0,
+      "opportunity_priority": 27,
+      "opportunity_reasons": [
+        "Freelance"
+      ],
+      "location_tier": "T3",
+      "score": 100,
+      "matched_skills": [
+        "Python",
+        "LLM"
+      ],
+      "fit_status": "review",
+      "fit_reasons": [
+        "Compétences attestées : Python, LLM"
+      ],
+      "fit_gaps": [
+        "Lieu exact ou accès depuis la France à confirmer",
+        "Compétences du titre non attestées : Django",
+        "Technologies demandées non attestées : django",
+        "Expérience minimale non précisée",
+        "Ouverture et conditions à confirmer sur la fiche source"
+      ],
+      "id": 116,
+      "published_at": "2026-10-29",
+      "first_seen_at": "2026-10-30T16:33:04.542344",
+      "last_seen_at": "2026-10-30T16:33:04.542344"
+    },
+    {
+      "title": "Développeur .NET React – H/F",
+      "company": "STORM GROUP",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-front-end-javascript-node-react-angular-vue/developpeur-net-react-h-f-61",
+      "source_url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-front-end-javascript-node-react-angular-vue/developpeur-net-react-h-f-61",
+      "source": "freework",
+      "contract": "Freelance",
+      "description": "#StormYourCareer ✨ Rejoins STORM GROUP et construis ta carrière avec nous ! Aligne les enjeux métiers et les solutions SI Nous recherchons un(e) Développeur(se) .NET React pour renforcer nos équipes et accompagner l’évolution technologique des applications de nos clients. Intégré(e) au cœur d’une Feature Team dynamique, ton rôle combinera le développement de nouvelles fonctionnalités d’envergure, la maintenance d’une stack technique moderne, la conception d’architectures d’API robustes et le design d’interfaces utilisateurs intuitives. Ton futur environnement Tu évolueras au sein d’une Feature Team agile et pluridisciplinaire, chargée de l’ensemble des traitements API complexes (collecte, distribution, gestion des modules métiers) ainsi que des interfaces de monitoring, de mise en qualité et de projection des données. Travaillant selon des standards d’ingénierie élevés (Clean Code, intégration continue, démarche DevOps), tu seras un contributeur clé pour sécuriser la maintenabilité technique et l’intégration cohérente des produits dans le système d’information global. Tes missions clés Développement, Clean Code & DevOps : Développer et implémenter les nouvelles fonctionnalités Web et API en respectant scrupuleusement les principes du Clean Code. Participer activement à la mise en œuvre de la stratégie d’intégration continue (CI/CD) et à la démarche DevOps du projet. Assurer le suivi rigoureux des déploiements et des mises en production du socle applicatif selon les standards de l’entreprise. Réaliser des revues de code régulières pour garantir la qualité et la maintenabilité technique à long terme du produit. Architecture & Conception Technique : Apporter une assistance technique de pointe sur la conception du produit et résoudre les problématiques d’implémentation complexes. Analyser l’impact de la conception des modules sur l’architecture technique globale du SI et participer aux choix d’architecture applicative. Élaborer le design technique des solutions, définir et mettre en place l’architecture technique des composants du produit. Cadrage, Delivery Agile & Support : Analyser les besoins des utilisateurs et retranscrire les spécifications fonctionnelles sous forme de User Stories. Réaliser le chiffrage et l’estimation de chaque spécification fonctionnelle dans le cadre des rituels de la Feature Team (mode Scrum). Assurer le support technique de niveau supérieur auprès des utilisateurs du produit et s’inscrire dans une démarche d’amélioration continue. Ton profil Formation : Diplôme d’Ingénieur ou Bac+5 spécialisé en informatique ou développement logiciel. Expérience : Tu justifies d’une expérience significative et réussie en développement fullstack .NET / React, idéalement acquise dans des environnements fonctionnels complexes. Expertise Technique Impérative : Excellente maîtrise du framework .NET Core pour la partie Backend (conception d’API REST). Parfaite maîtrise de la librairie React JS pour la conception d’interfaces web dynamiques et responsives. Pratique confirmée de l’outil de versioning et de collaboration GitHub . Méthodologie & Culture : Solide culture des pratiques DevOps, de l’intégration continue et de la méthodologie de projet Scrum / Agile. Langues : Anglais professionnel courant indispensable. Tes atouts Esprit Analytique et de Synthèse : Capacité à appréhender des architectures distribuées denses pour concevoir des modules d’API fiables et optimisés. Rigueur et Culture Craftsmanship : Attachement profond aux bonnes pratiques de développement (Clean Code, tests, maintenabilité, documentation). Aisance Relationnelle et Esprit d’Équipe : Excellentes compétences de communication pour collaborer efficacement en Feature Team et assurer une interface de qualité avec les utilisateurs. Nos avantages Remboursement des titres de transport à hauteur de 75% . Tickets restaurant pris en charge par STORM GROUP à hauteur de 50% ( 10,5€ / jour ). Accès Gymlib / Wellpass (sport et bien-être). Contrat Santé / Prévoyance mis en place auprès de la compagnie Alan. Formation continue : Accès à Udemy Business . Prime de cooptation, prime d’intéressement et de participation. Deux à trois jours de télétravail par semaine. 5 raisons de nous rejoindre Parcours sur mesure : Co-construis une trajectoire professionnelle unique, adaptée à tes ambitions. Missions Stratégiques : Interviens sur des projets d’envergure, en parfaite cohérence avec ton expertise. Suivi Dédié : Bénéficie d’un pilotage annuel structuré pour garantir ta progression continue. Excellence Continue : Développe tes compétences au quotidien au sein d’un écosystème exigeant. Performance Durable : Évolue dans un cadre où l’exigence métier respecte ton équilibre de vie. Notre processus de sélection Échange introductif avec un chargé de recrutement. Entretien métier avec évaluation technique approfondie. Rencontre finale pour validation du fit et projection sur la mission. Storm Group encourage une culture inclusive et multiculturelle où la diversité des profils nourrit notre intelligence collective. En rejoignant la Storm Team, tu intègres un écosystème engagé qui place le développement de tes talents au cœur de sa stratégie, tout en agissant concrètement pour la solidarité et la réduction de l'empreinte environnementale, aussi bien au sein de nos bureaux que dans les projets d'envergure que nous menons chez nos clients.",
+      "location": "75002, Paris, Île-de-France",
+      "remote": "partial",
+      "salary": "500-550 €",
+      "experience_min": null,
+      "published_at": "2026-10-30",
+      "fetched_at": "2026-10-30T15:29:04.384052+00:00",
+      "availability_status": "unverified",
+      "language": "fr",
+      "days_ago": 0,
+      "opportunity_priority": 26,
+      "opportunity_reasons": [
+        "Freelance",
+        "Hebergement possible : Paris / Lyon / Lille"
+      ],
+      "score": 0,
+      "matched_skills": [
+        "React"
+      ],
+      "fit_status": "review",
+      "fit_reasons": [
+        "Lieu accessible depuis Paris, Lyon ou Lille",
+        "Compétences attestées : React"
+      ],
+      "fit_gaps": [
+        "Compétences du titre non attestées : .net",
+        "Technologies demandées non attestées : .net",
+        "Expérience minimale non précisée",
+        "Ouverture et conditions à confirmer sur la fiche source"
+      ],
+      "id": 117,
+      "first_seen_at": "2026-10-30T16:33:04.542344",
+      "last_seen_at": "2026-10-30T16:33:04.542344"
+    },
+    {
+      "title": "Développeur Golang Fullstack",
+      "company": "Digistrat consulting",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-fullstack/developpeur-golang-fullstack-39",
+      "source_url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-fullstack/developpeur-golang-fullstack-39",
+      "source": "freework",
+      "contract": "Freelance",
+      "description": "🏭 Secteurs stratégiques : Banque d’investissement 🗓 Démarrage : ASAP PAS DE FULL REMOTE NI SOUS TRAITANCE MERCI 💡 Contexte /Objectifs : Les applications sont développées majoritairement en GO. Le candidat devra faire du GO pendant la mission. La combinaison idéale des technologies demandées est GO avec Python Mission: La mission consiste à : Développement évolutif sur les différentes applications du pôle ( JET, Compo Loader, etc .. ) Contribution au cycle de release (chiffrage, conception) Participation au support de niveau 2",
+      "location": "Paris, France",
+      "remote": "partial",
+      "salary": "530-600 €",
+      "experience_min": null,
+      "published_at": "2026-10-30",
+      "fetched_at": "2026-10-30T15:29:04.408213+00:00",
+      "availability_status": "unverified",
+      "language": "fr",
+      "days_ago": 0,
+      "opportunity_priority": 26,
+      "opportunity_reasons": [
+        "Freelance",
+        "Hebergement possible : Paris / Lyon / Lille"
+      ],
+      "score": 0,
+      "matched_skills": [
+        "Python"
+      ],
+      "fit_status": "review",
+      "fit_reasons": [
+        "Lieu accessible depuis Paris, Lyon ou Lille",
+        "Compétences attestées : Python"
+      ],
+      "fit_gaps": [
+        "Compétences du titre non attestées : golang",
+        "Technologies demandées non attestées : go",
+        "Expérience minimale non précisée",
+        "Ouverture et conditions à confirmer sur la fiche source"
+      ],
+      "id": 101,
+      "first_seen_at": "2026-10-30T16:33:04.542344",
+      "last_seen_at": "2026-10-30T16:33:04.542344"
+    },
+    {
+      "title": "Développeur Fullstack PHP / React - Télécommunications (F/H)",
+      "company": "CELAD",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-php-symfony-laravel-drupal/developpeur-fullstack-php-react-telecommunications-f-h-2",
+      "source_url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-php-symfony-laravel-drupal/developpeur-fullstack-php-react-telecommunications-f-h-2",
+      "source": "freework",
+      "contract": "Freelance",
+      "description": "Dans le cadre d'une mission de longue durée, nous recherchons un(e) Développeur(se) Fullstack PHP / React pour renforcer les équipes qui conçoivent et font évoluer les applications web des activités grand public. Vous interviendrez sur des applications en production utilisées chaque jour par des dizaines de milliers d'utilisateurs, avec des enjeux à la fois techniques, commerciaux et réglementaires. Vos missions : - Concevoir, développer et faire évoluer des fonctionnalités web en intervenant sur l'ensemble de la chaîne, du back-end à l'interface utilisateur. - Développer des API et des services back-end avec PHP 8+ et Symfony. - Concevoir et faire évoluer les interfaces front-end avec React et TypeScript. - Exploiter les bases de données MySQL/MariaDB pour répondre aux besoins fonctionnels et techniques des applications. - Participer au maintien en conditions opérationnelles des applications et contribuer à leur fiabilité en production. - Collaborer avec les leads techniques, développeurs, chef de projet, QA et designers au sein d'une équipe produit. - Travailler en lien direct avec les équipes métier pour comprendre les besoins et proposer des solutions adaptées.",
+      "location": "Paris, Île-de-France",
+      "remote": "none",
+      "salary": "350-450 €",
+      "experience_min": null,
+      "published_at": "2026-10-28",
+      "fetched_at": "2026-10-30T15:29:06.223145+00:00",
+      "availability_status": "unverified",
+      "language": "fr",
+      "days_ago": 2,
+      "opportunity_priority": 24,
+      "opportunity_reasons": [
+        "Freelance",
+        "Hebergement possible : Paris / Lyon / Lille"
+      ],
+      "location_tier": "T1",
+      "score": 100,
+      "matched_skills": [
+        "React",
+        "TypeScript",
+        "MySQL"
+      ],
+      "fit_status": "review",
+      "fit_reasons": [
+        "Lieu accessible depuis Paris, Lyon ou Lille",
+        "Compétences attestées : React, TypeScript, MySQL"
+      ],
+      "fit_gaps": [
+        "Rythme de présence à confirmer",
+        "Compétences du titre non attestées : php",
+        "Technologies demandées non attestées : php, symfony",
+        "Expérience minimale non précisée",
+        "Ouverture et conditions à confirmer sur la fiche source"
+      ],
+      "id": 118,
+      "first_seen_at": "2026-10-30T16:33:04.542344",
+      "last_seen_at": "2026-10-30T16:33:04.542344"
+    },
+    {
+      "title": "Ingénieur CloudOps Azure / DevOps",
+      "company": "NETSEC DESIGN",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/ingenieur-devops-cloud/ingenieur-cloudops-azure-devops",
+      "source_url": "https://www.free-work.com/fr/tech-it/job-mission/ingenieur-devops-cloud/ingenieur-cloudops-azure-devops",
+      "source": "freework",
+      "contract": "Freelance",
+      "description": "Au sein de l'équipe technique d'un éditeur de logiciels, vous contribuez à la conception, au déploiement et à l'exploitation des infrastructures Azure et des applications métiers. Vous intervenez sur plusieurs produits, dans les environnements de développement, de préproduction et de production. Le poste associe une forte dimension CloudOps et administration système à des activités DevOps. Il implique une prise en charge opérationnelle des environnements et ne se limite pas aux pipelines CI/CD ou à l'infrastructure as code. Missions principales : - Contribuer à l'architecture et à l'urbanisation des environnements Azure : Application Gateway, Firewall, réseaux virtuels, sous-réseaux, AKS, machines virtuelles et VPN. - Assurer le maintien en condition opérationnelle des infrastructures et applications : systèmes Windows et Linux, clusters Kubernetes, traitement des incidents et demandes d'intervention. - Piloter en autonomie des projets de déploiement et de migration, de la conception à la mise en service, avec documentation, suivi et reporting. - Installer, configurer et déployer les applications métiers sur Azure et Kubernetes. - Mettre en place et standardiser les pipelines d'intégration et de déploiement continus sous Azure DevOps ; automatiser les opérations avec PowerShell. - Contribuer à la sécurité, au respect des directives internes, à la standardisation des environnements et à l'optimisation des coûts cloud dans une démarche FinOps. - Améliorer les processus opérationnels et contribuer à des usages maîtrisés de l'intelligence artificielle. Exemples de projets : - Déploiement d'un cluster AKS derrière une Application Gateway et isolation des équipes sur un cluster de développement partagé. - Mise en place d'un VPN site-à-site Azure ou d'un cluster k3s dans un réseau industriel privé. - Déploiement d'une solution de messagerie de type RabbitMQ en haute disponibilité. Livrables attendus : Environnements et applications déployés et opérationnels ; scripts d'automatisation et pipelines ; schémas d'architecture, documentation technique et procédures d'exploitation ; suivi des déploiements et migrations.",
+      "location": "Puteaux, Île-de-France",
+      "remote": "none",
+      "salary": "400-550 €",
+      "experience_min": null,
+      "published_at": "2026-10-28",
+      "fetched_at": "2026-10-30T15:29:07.215023+00:00",
+      "availability_status": "unverified",
+      "language": "fr",
+      "days_ago": 2,
+      "opportunity_priority": 22,
+      "opportunity_reasons": [
+        "Freelance",
+        "Hebergement possible : Paris / Lyon / Lille"
+      ],
+      "location_tier": "T1",
+      "score": 100,
+      "matched_skills": [
+        "Kubernetes"
+      ],
+      "fit_status": "review",
+      "fit_reasons": [
+        "Lieu accessible depuis Paris, Lyon ou Lille",
+        "Compétences attestées : Kubernetes"
+      ],
+      "fit_gaps": [
+        "Rythme de présence à confirmer",
+        "Compétences du titre non attestées : Azure",
+        "Technologies demandées non attestées : azure",
+        "Expérience minimale non précisée",
+        "Ouverture et conditions à confirmer sur la fiche source"
+      ],
+      "id": 119,
+      "first_seen_at": "2026-10-30T16:33:04.542344",
+      "last_seen_at": "2026-10-30T16:33:04.542344"
+    },
+    {
+      "title": "Ingénieur DevSecOps Checkmarx (F/H)",
+      "company": "Atlanse",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/ingenieur-securite/ingenieur-devsecops-checkmarx-f-h",
+      "source_url": "https://www.free-work.com/fr/tech-it/job-mission/ingenieur-securite/ingenieur-devsecops-checkmarx-f-h",
+      "source": "freework",
+      "contract": "Freelance",
+      "description": "Vous accompagnerez les développeurs de la DSI (répartis entre Paris et Porto) dans l'adoption des bonnes pratiques de développement et l'utilisation des outils DevSecOps mis à leur disposition, notamment : Bitbucket, Jenkins, Azure DevOps, Sonar, Checkmarx, Artifactory,  Deploy,  Release ainsi que GitLab dans la perspective d’une migration progressive vers GitLab. Votre rôle Accompagnement et formation des équipes de développement ·       Accompagner les développeurs dans l'utilisation des outils DevSecOps et l'adoption des bonnes pratiques de développement ·       Organiser le code source dans Bitbucket et, à terme, dans GitLab, en mettant en place des workflows adaptés (GitFlow ou autres) ·       Former les équipes aux bonnes pratiques en matière de qualité et de sécurité et les sensibiliser aux enjeux de sécurité tout au long du cycle de développement ·       Guider les développeurs sans se substituer à leurs responsabilités CI/CD, industrialisation et maintenance de la bibliothèque partagée ·       Accompagner la configuration et l'optimisation des pipelines CI/CD dans Jenkins, Azure DevOps et, à terme, GitLab CI/CD ·       Automatiser le build et le déploiement des applications et de leurs dépendances ·       Accompagner les équipes dans la mise en œuvre de la migration vers GitLab ·       Aider à la construction des packages et à la rédaction des scripts de déploiement avec  Deploy ·       Fournir et maintenir une Jenkins Shared Library réutilisable afin de standardiser les pipelines, de faciliter le travail des développeurs et de garantir la cohérence ainsi que la qualité des déploiements ·       Participer à la définition des bonnes pratiques de pipeline-as-code dans une logique de standardisation et de migration progressive vers GitLab Mise en œuvre des pratiques qualité et sécurité ·       Guider les équipes dans la mise en place des tests unitaires et de l'analyse statique afin de garantir la qualité et la sécurité du code ·       Définir des critères de validation de qualité et de sécurité pour valider les livrables, tout en apportant un support aux équipes ·       Contribuer à l'intégration des contrôles qualité et sécurité dans les pipelines GitLab CI/CD dans le cadre de la transition cible Préparation et accompagnement de la migration vers GitLab ·       Participer à la préparation et à l'accompagnement de la migration à moyen terme vers GitLab ·       Identifier les impacts organisationnels, techniques et méthodologiques liés à cette transition ·       Contribuer à la définition des standards, des modèles de projets, des templates CI/CD et des bonnes pratiques associées à la plateforme cible ·       Accompagner la montée en compétences des équipes sur GitLab, son modèle de collaboration, ses pipelines CI/CD et ses fonctionnalités DevSecOps afin de faciliter son adoption progressive",
+      "location": "Île-de-France, France",
+      "remote": "partial",
+      "salary": "400-500 €",
+      "experience_min": null,
+      "published_at": "2026-10-26",
+      "fetched_at": "2026-10-30T15:29:08.606092+00:00",
+      "availability_status": "unverified",
+      "language": "fr",
+      "days_ago": 4,
+      "opportunity_priority": 18,
+      "opportunity_reasons": [
+        "Freelance",
+        "Hebergement possible : Paris / Lyon / Lille"
+      ],
+      "location_tier": "T1",
+      "score": 100,
+      "matched_skills": [
+        "GitLab"
+      ],
+      "fit_status": "review",
+      "fit_reasons": [
+        "Lieu accessible depuis Paris, Lyon ou Lille",
+        "Compétences attestées : GitLab"
+      ],
+      "fit_gaps": [
+        "Compétences du titre non attestées : checkmarx",
+        "Technologies demandées non attestées : azure, checkmarx",
+        "Expérience minimale non précisée",
+        "Ouverture et conditions à confirmer sur la fiche source"
+      ],
+      "id": 115,
+      "first_seen_at": "2026-10-30T16:33:04.542344",
+      "last_seen_at": "2026-10-30T16:33:04.542344"
+    },
+    {
+      "title": "Data ingénieur Databricks  Python SQL  430 e prljour",
+      "company": "BI SOLUTIONS",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-base-de-donnees-sql-pl-sql-oracle/data-ingenieur-databricks-python-sql-430-e-prljour",
+      "source_url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-base-de-donnees-sql-pl-sql-oracle/data-ingenieur-databricks-python-sql-430-e-prljour",
+      "source": "freework",
+      "contract": "Freelance",
+      "description": "Analytics Engineer Digital In Store  430 e par jour 3 ans minimum en Analytics/Data Engineering ou 5 ans en Data Analyse avec expérience Data Engineering. dbt, Airflow, Databricks, Python et SQL. Avoir une expérience significative dans des grands comptes, rigoureux Bonnes expériences en data  Python SQL Bonne capacité d'adaptation excellente expression orale et ecrite. Mission en région Parisienne , avec des dlacements en provinces une fois par semaine exceptionnellement Analytics/Data Engineering ou 5 ans en Data Analyse avec expérience Data Engineering. dbt, Airflow, Databricks, Python et SQL. 430 e par jour",
+      "location": "Île-de-France, France",
+      "remote": "partial",
+      "salary": "400-430 €",
+      "experience_min": null,
+      "published_at": "2026-10-26",
+      "fetched_at": "2026-10-30T15:29:02.970666+00:00",
+      "availability_status": "unverified",
+      "language": "fr",
+      "days_ago": 4,
+      "opportunity_priority": 18,
+      "opportunity_reasons": [
+        "Freelance",
+        "Hebergement possible : Paris / Lyon / Lille"
+      ],
+      "score": 0,
+      "matched_skills": [
+        "Python"
+      ],
+      "fit_status": "review",
+      "fit_reasons": [
+        "Lieu accessible depuis Paris, Lyon ou Lille",
+        "Compétences attestées : Python"
+      ],
+      "fit_gaps": [
+        "Compétences du titre non attestées : databricks",
+        "Technologies demandées non attestées : dbt, databricks",
+        "Expérience minimale non précisée",
+        "Ouverture et conditions à confirmer sur la fiche source"
+      ],
+      "id": 120,
+      "first_seen_at": "2026-10-30T16:33:04.542344",
+      "last_seen_at": "2026-10-30T16:33:04.542344"
+    }
+  ]
+}

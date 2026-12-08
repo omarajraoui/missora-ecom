@@ -1,0 +1,113 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[default]{lato}
+\usepackage[french]{babel}
+\usepackage[left=1.5cm,right=1.5cm,top=1.2cm,bottom=1.2cm]{geometry}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage{fontawesome5}
+\usepackage{ragged2e}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{tabularx}
+\usepackage{multicol}
+\usepackage[hidelinks]{hyperref}
+\definecolor{accent}{HTML}{1F4E79}
+\definecolor{separator}{gray}{0.6}
+\newcommand{\contactsep}{\hspace{1.5mm}{\color{separator}\textbar}\hspace{1.5mm}}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\tabcolsep}{0pt}
+\urlstyle{same}
+\raggedbottom
+\input{glyphtounicode}
+\pdfgentounicode=1
+\titleformat{\section}{\vspace{-4pt}\large\bfseries\color{accent}}{}{0em}{}[\color{accent}\titlerule\vspace{-5pt}]
+
+\newcommand{\resumeItem}[1]{
+\item\small{{#1 \vspace{-2pt}}}
+}
+
+\newcommand{\resumeSubheading}[4]{
+\vspace{-2pt}\item
+\begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+\textbf{#1} & \textbf{\small #2} \\
+\textit{\small#3} & \textit{\small #4} \\
+\end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand\labelitemi{$\bullet$}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in,label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.2in,label=\textbullet]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+\noindent
+\begin{minipage}[c]{0.22\textwidth}
+  \centering
+  \begin{tikzpicture}
+    \clip (0,0) circle (1.5cm);
+    \node[inner sep=0pt] at (0,0) {\includegraphics[width=3.6cm,height=3.6cm]{<<photo_path>>}};
+  \end{tikzpicture}
+\end{minipage}%
+\begin{minipage}[c]{0.78\textwidth}
+  \raggedright
+  {\Huge\bfseries <<name>>\par}
+  \vspace{2mm}
+  {\large\color{accent} <<title>>\par}
+  \vspace{2mm}
+  {\small
+    \mbox{\faPhone\enspace <<phone>>}\contactsep
+    \mbox{\faEnvelope\enspace\href{mailto:<<email>>}{<<email>>}}\contactsep
+    \mbox{\faMapMarker*\enspace <<location>>}\par
+    \vspace{1mm}
+    \mbox{\faLinkedin\enspace\href{https://<<linkedin>>}{<<linkedin>>}}\contactsep
+    \mbox{\faGithub\enspace\href{https://<<github>>}{<<github>>}}\par
+  }
+\end{minipage}
+\par\vspace{3mm}
+{\color{accent}\hrule height 0.8pt}
+\vspace{3mm}
+{\normalsize\justifying\noindent <<summary>>\par}
+\vspace{3mm}
+
+\section{Exp\'erience Professionnelle}
+
+\resumeSubHeadingListStart
+
+<<experiences>>
+
+\resumeSubHeadingListEnd
+
+\section{Formation}
+
+\resumeSubHeadingListStart
+
+<<education>>
+
+\resumeSubHeadingListEnd
+
+\vspace{-16pt}
+
+\section{Comp\'etences Techniques}
+
+\begin{itemize}[leftmargin=0.15in,label={}]
+\small{\item{
+<<skills>>
+}}
+\end{itemize}
+
+\vspace{-16pt}
+
+\section{Langues}
+
+\begin{itemize}[leftmargin=0.15in,label={}]
+\small{\item{
+<<languages>>
+}}
+\end{itemize}
+
+\end{document}

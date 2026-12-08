@@ -1,0 +1,26 @@
+{
+  "cv_active": "default",
+  "letter_active": "custom",
+  "cv_layout": {
+    "photo": "left",
+    "columns": 1,
+    "accent": "#1D4ED8",
+    "font": "lato",
+    "main": [
+      "summary",
+      "experiences",
+      "education",
+      "skills",
+      "languages"
+    ],
+    "side": [],
+    "density": "normal",
+    "hidden": [],
+    "titles": {},
+    "photo_size": 3.4,
+    "photo_shape": "round",
+    "side_ratio": 32,
+    "heading_style": "underline",
+    "header_align": "center"
+  }
+}

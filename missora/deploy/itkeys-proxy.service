@@ -1,0 +1,11 @@
+[Unit]
+Description=ITKEYS password proxy (Caddy, 127.0.0.1:8088)
+After=network-online.target itkeys-api.service
+
+[Service]
+ExecStart=%h/.local/bin/caddy run --config %h/.config/itkeys/Caddyfile --adapter caddyfile
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=default.target

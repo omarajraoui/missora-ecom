@@ -1,0 +1,18 @@
+[Unit]
+Description=Claude Code Remote Control ITKEYS (always on, phone / claude.ai/code)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=omarajraoui5
+WorkingDirectory=/home/omarajraoui5/ITKEYS
+Environment=HOME=/home/omarajraoui5
+Environment=PATH=/home/omarajraoui5/.local/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=/home/omarajraoui5/.local/bin/claude remote-control --name itkeys-vm --permission-mode bypassPermissions
+Restart=always
+RestartSec=10
+MemoryHigh=2000M
+MemoryMax=2500M
+
+[Install]
+WantedBy=multi-user.target

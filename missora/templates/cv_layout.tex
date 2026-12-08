@@ -1,0 +1,58 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[default]{lato}
+\usepackage[french]{babel}
+\usepackage[left=1.5cm,right=1.5cm,top=1.2cm,bottom=1.2cm]{geometry}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage{fontawesome5}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{paracol}
+\usepackage[hidelinks]{hyperref}
+\definecolor{accent}{HTML}{1D4ED8}
+\definecolor{separator}{HTML}{B0B0B0}
+\newcommand{\contactsep}{\hspace{1.5mm}{\color{separator}\textbar}\hspace{1.5mm}}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\columnsep}{6mm}
+\raggedbottom
+\newcommand{\cvband}[1]{\colorbox{accent}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\raggedright\strut #1}}}
+\titleformat{\section}{\large\bfseries\color{accent}}{}{0em}{}[\vspace{-2pt}{\color{accent}\titlerule[0.6pt]}]
+\titlespacing*{\section}{0pt}{10pt}{4pt}
+\newcommand{\resumeItem}[1]{\item\small{{#1 \vspace{-2pt}}}}
+% In a narrow column, the dates and place go under the title instead of beside it.
+\newcommand{\resumeSubheading}[4]{\vspace{-2pt}\item
+  \ifdim\linewidth<9cm
+  {\textbf{#1}\par\textit{\small #3}\par{\small\color{black!65} #2\,\textperiodcentered\, #4}\par}\vspace{2pt}
+  \else
+  \begin{tabular*}{\linewidth}[t]{@{}p{0.62\linewidth}@{\extracolsep{\fill}}r@{}}
+  \textbf{#1} & \textbf{\small #2} \\ \textit{\small #3} & \textit{\small #4} \\
+  \end{tabular*}\vspace{-7pt}
+  \fi}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0pt,label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.18in,label=\textbullet]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-4pt}}
+\begin{document}
+\noindent \begin{minipage}[c]{3.4cm}\centering\begin{tikzpicture}\clip (0,0) circle (1.7cm);\node[inner sep=0pt] at (0,0) {\includegraphics[width=3.4cm,height=3.4cm]{<<photo_path>>}};\end{tikzpicture}\end{minipage}\hfill \begin{minipage}[c]{\dimexpr\textwidth-3.4cm-5mm\relax}\centering {\Huge\bfseries <<name>>\par}\vspace{2mm}{\large\color{accent} <<title>>\par}\vspace{2mm}{\small \centering \mbox{\faPhone\enspace <<phone>>}\contactsep\mbox{\faEnvelope\enspace\href{mailto:<<email>>}{<<email>>}}\contactsep\mbox{\faMapMarker*\enspace <<location>>}\par\vspace{1mm}\mbox{\faLinkedin\enspace\href{https://<<linkedin>>}{<<linkedin>>}}\par}\end{minipage}
+\par\vspace{3mm}
+{\color{accent}\hrule height 0.8pt}
+\vspace{2mm}
+\section{Profil}
+{\small\noindent <<summary>>\par}
+\section{Expérience professionnelle}
+\resumeSubHeadingListStart
+<<experiences>>
+\resumeSubHeadingListEnd
+\section{Formation}
+\resumeSubHeadingListStart
+<<education>>
+\resumeSubHeadingListEnd
+\section{Compétences techniques}
+{\small\raggedright <<skills>>\par}
+\section{Langues}
+{\small\raggedright <<languages>>\par}
+\end{document}

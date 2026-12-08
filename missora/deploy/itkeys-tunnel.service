@@ -1,0 +1,12 @@
+[Unit]
+Description=ITKEYS Cloudflare quick tunnel
+After=network-online.target itkeys-proxy.service
+Wants=itkeys-proxy.service
+
+[Service]
+ExecStart=%h/.local/bin/cloudflared tunnel --no-autoupdate --url http://127.0.0.1:8088
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

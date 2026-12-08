@@ -1,0 +1,13 @@
+[Unit]
+Description=Keep the itkeys-ssh Claude Code session running
+
+[Service]
+Environment=PATH=%h/.local/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=%h/ITKEYS/deploy/claude-ssh-keepalive.sh
+Restart=always
+RestartSec=10
+# The tmux server must survive a restart of this watchdog.
+KillMode=process
+
+[Install]
+WantedBy=default.target

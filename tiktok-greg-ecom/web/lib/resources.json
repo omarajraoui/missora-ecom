@@ -1,0 +1,101 @@
+[
+  {
+    "resource_id": "google_trends",
+    "name": "Google Trends Explore",
+    "stage": "demand",
+    "entry_url": "https://trends.google.com/trends/explore",
+    "reference_url": "https://support.google.com/trends/answer/4365533?hl=fr",
+    "signal": "Intérêt relatif par terme période et pays",
+    "limitation": "Indice normalisé et échantillonné ; ni ventes ni volume absolu ; zéro peut masquer un faible volume",
+    "access_observed": "Documentation officielle consultée ; aucune série produit collectée",
+    "checked_at": "2026-11-25"
+  },
+  {
+    "resource_id": "keyword_planner",
+    "name": "Google Keyword Planner",
+    "stage": "demand",
+    "entry_url": "https://ads.google.com/home/tools/keyword-planner/",
+    "reference_url": "https://support.google.com/google-ads/answer/7337243?hl=fr",
+    "signal": "Estimations de recherches et coûts de ciblage Search",
+    "limitation": "Estimations Search non transférables directement au CPC Shopping ou à la rentabilité",
+    "access_observed": "Documentation officielle consultée ; compte utilisateur non connecté",
+    "checked_at": "2026-11-25"
+  },
+  {
+    "resource_id": "google_transparency",
+    "name": "Google Ads Transparency Center",
+    "stage": "competition",
+    "entry_url": "https://adstransparency.google.com/",
+    "reference_url": "https://support.google.com/My-Ad-Center-Help/answer/12155361?hl=en",
+    "signal": "Annonces par annonceur ou site avec filtres région et date",
+    "limitation": "Présence publicitaire ne prouve ni commandes ni bénéfice ; couverture distincte d'un recensement du marché",
+    "access_observed": "Documentation officielle consultée ; aucun comptage exhaustif effectué",
+    "checked_at": "2026-11-25"
+  },
+  {
+    "resource_id": "tiktok_creative",
+    "name": "TikTok Creative Center Top Ads",
+    "stage": "discovery",
+    "entry_url": "https://ads.tiktok.com/creative/creativeCenter",
+    "reference_url": "https://ads.tiktok.com/resources/help/article/how-to-use-the-top-ads-dashboard?lang=en",
+    "signal": "Créations publicitaires avec filtres pays industrie et période",
+    "limitation": "Signal TikTok ; pas une preuve de demande Google ; ancien lien Top Products redirige",
+    "access_observed": "Accueil accessible ; documentation indique cinq annonces hors connexion ; Top Products non validé",
+    "checked_at": "2026-11-25"
+  },
+  {
+    "resource_id": "alibaba",
+    "name": "Alibaba Buyer Central",
+    "stage": "supply",
+    "entry_url": "https://www.alibaba.com/",
+    "reference_url": "https://buyer.alibaba.com/page/how_it_wroks.html",
+    "signal": "Fabricants grossistes produits existants et personnalisations avec demande de devis",
+    "limitation": "MOQ prix unité livraison stock et échantillon à confirmer ; pas de tarif livré garanti par une fiche",
+    "access_observed": "Guide officiel accessible ; aucun devis ni vendeur contacté",
+    "checked_at": "2026-11-25"
+  },
+  {
+    "resource_id": "canton",
+    "name": "Canton Fair Online",
+    "stage": "supply",
+    "entry_url": "https://www.cantonfair.org.cn/",
+    "reference_url": "https://cz.mofcom.gov.cn/opportunities/art/2026/art_2243893a0d25446e917e85b4663dfdfd.html",
+    "signal": "Catalogue de produits exposants et nouveautés",
+    "limitation": "Annonce de nouveauté ne prouve ni exclusivité ni demande ni accessibilité avec 500 euros",
+    "access_observed": "Présentation officielle 2026 consultée ; catalogue et prix non collectés",
+    "checked_at": "2026-11-25"
+  },
+  {
+    "resource_id": "kickstarter",
+    "name": "Kickstarter Discover",
+    "stage": "discovery",
+    "entry_url": "https://www.kickstarter.com/discover",
+    "reference_url": "https://start.kickstarter.com/kickstarter-release-notes/smarter-search-discovery?hs_amp=true",
+    "signal": "Projets en lancement et besoins émergents",
+    "limitation": "Précommande ou financement ne prouve pas disponibilité fournisseur ni droit de revendre le produit",
+    "access_observed": "Documentation officielle accessible ; page Discover sans texte exploitable dans cet outil",
+    "checked_at": "2026-11-25"
+  },
+  {
+    "resource_id": "maison_objet",
+    "name": "Maison et Objet et MOM",
+    "stage": "supply",
+    "entry_url": "https://www.maison-objet.com/en/paris/visit/retail",
+    "reference_url": "https://www.maison-objet.com/en/paris/visit/retail",
+    "signal": "Marques et sourcing professionnel dans la maison et la décoration",
+    "limitation": "Source sectorielle ; conditions de gros et expédition à vérifier ; aucun billet ou abonnement acheté",
+    "access_observed": "Page officielle accessible ; aucune sélection fournisseur effectuée",
+    "checked_at": "2026-11-25"
+  },
+  {
+    "resource_id": "global_sources",
+    "name": "Global Sources",
+    "stage": "supply",
+    "entry_url": "https://www.globalsources.com/",
+    "reference_url": "https://a.globalsources.com/mag/Sample_Order_Booklet_Hardware.PDF",
+    "signal": "Catalogue B2B et échantillons",
+    "limitation": "Guide échantillons ancien ; catalogue actuel non vérifié dans cette session",
+    "access_observed": "Accueil renvoie HTTP 429 ; aucune relance ou tentative de contournement",
+    "checked_at": "2026-11-25"
+  }
+]

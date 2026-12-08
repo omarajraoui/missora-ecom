@@ -1,0 +1,40 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node.js
+node_modules/
+.next/
+dist/
+build/
+.turbo/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.npmrc
+.ssh/
+credentials.json
+secrets.json
+
+# Cache and logs
+.cache/
+*.log
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Missora private data and generated documents
+/missora/data/
+/missora/output/
+
+# System
+.DS_Store
